@@ -252,7 +252,7 @@ The owner's brief: we can make anything in steel. Find where demand outruns supp
 | 3 | **Ports and logistics** | US intermodal container chassis; specialised shipping containers (India's ₹10,000 crore scheme) | See earlier sections | US duties of 73-187% on the alternatives; China makes 85-97% of containers | Excellent |
 | 4 | **Mining (Australia)** | Conveyor structures and idler frames, chutes, screens, wear-liner frames | Constant replacement demand | China supplies about 75% of import volume in related mining machinery; India is the fastest-growing supplier (+31% a year) | Good |
 | 5 | **Prefab steel buildings (Australia)** | Cold rooms, spray booths, clean rooms, site and camp modules, carports | Australian prefab imports hit a record A$326m (year to Nov 2025); steel prefab A$227m, up 28.9% | China supplies 66% | Good |
-| 6 | **Shipbuilding blocks** | Hull blocks and non-sensitive modules for Indian yards (₹-backed US$5.4bn subsidy); later, allied/US programmes | US Navy plan allows limited overseas fabrication of non-sensitive modules | Allies want non-Chinese capacity | Long-term; needs class-society welding approvals |
+| 6 | **Shipbuilding blocks** | Hull blocks and non-sensitive modules for Indian yards (backed by a US$5.4bn Indian subsidy); later, allied/US programmes | US Navy plan allows limited overseas fabrication of non-sensitive modules | Allies want non-Chinese capacity | Long-term; needs class-society welding approvals |
 | 7 | **Defence** | See the defence section | | | |
 
 **The big bet: "electrification steel" (ranks 1 and 2 as one platform).**
