@@ -240,3 +240,30 @@ Sources: https://www.federalregister.gov/documents/2026/06/18/2026-12330/certain
 **First 12 months:** register as a vendor with 2-3 Indian primes; win one trial order for trailers or shelters; qualify welding to ISO 3834 / EN 1090 for European work. Keep it to one person plus R&D time so it doesn't slow the US chassis project.
 
 Sources: https://www.outlookindia.com/national/indias-defence-exports-hit-record-high-of-rs-38424-crore-in-fy26, https://www.thestatesman.com/india/india-defence-exports-fy26-rajnath-singh-record-growth-1503576915.html, https://www.consilium.europa.eu/en/policies/safe/, https://www.orfonline.org/expert-speak/india-eu-sdp-and-safe-new-delhi-s-potential-as-a-non-eu-partner, https://www.acquisition.gov/index%2Ephp/dfars/part-225-foreign-acquisition, https://www.law.cornell.edu/cfr/text/48/252.225-7009, https://euobserver.com/229079/dragons-teeth-and-ditches-inside-the-baltics-new-950km-defence-barrier-against-russia/, https://www.defensenews.com/global/europe/2026/02/20/estonia-begins-buying-hundreds-of-pop-up-bunkers-to-fortify-border-with-russia
+
+## Beyond trailers: the big opportunity map (November 2026)
+
+The owner's brief: we can make anything in steel. Find where demand outruns supply, China dominates, and buyers want a non-Chinese source.
+
+| Rank | Arena | Products | Demand vs supply | Why buyers switch to India | Fit |
+|---|---|---|---|---|---|
+| 1 | **Grid and power hardware** | Transformer tanks; switchgear and ring-main-unit enclosures; prefabricated substations; lattice transmission towers and substation structures (hot-dip galvanised) | US power transformers take about 128 weeks, with a 30% supply deficit. Switchgear about 44 weeks. Australia's HumeLink alone is 832 towers and 52,610 t of steel, procured overseas because local mills can't supply. | Utilities avoid Chinese gear in critical infrastructure. Indian transformer exports are surging. | Excellent: cutting, punching, welding, galvanising |
+| 2 | **Data-centre power infrastructure** | Modular switchrooms (e-houses), power and cooling skids, generator and battery enclosures, racks, cable trays | The electrical switchroom is now the critical path in data-centre builds. Prefab power deployments up 31% in 2026. India's data-centre pipeline: US$126bn end-2025, heading past US$180bn. | Speed and non-Chinese content (US FEOC rules for batteries). India sales avoid tariffs. | Very good: steel frame plus integration; R&D for IP ratings, thermal and arc-fault testing |
+| 3 | **Ports and logistics** | US intermodal container chassis; specialised shipping containers (India's ₹10,000 crore scheme) | See earlier sections | US duties of 73-187% on the alternatives; China makes 85-97% of containers | Excellent |
+| 4 | **Mining (Australia)** | Conveyor structures and idler frames, chutes, screens, wear-liner frames | Constant replacement demand | China supplies about 75% of import volume in related mining machinery; India is the fastest-growing supplier (+31% a year) | Good |
+| 5 | **Prefab steel buildings (Australia)** | Cold rooms, spray booths, clean rooms, site and camp modules, carports | Australian prefab imports hit a record A$326m (year to Nov 2025); steel prefab A$227m, up 28.9% | China supplies 66% | Good |
+| 6 | **Shipbuilding blocks** | Hull blocks and non-sensitive modules for Indian yards (₹-backed US$5.4bn subsidy); later, allied/US programmes | US Navy plan allows limited overseas fabrication of non-sensitive modules | Allies want non-Chinese capacity | Long-term; needs class-society welding approvals |
+| 7 | **Defence** | See the defence section | | | |
+
+**The big bet: "electrification steel" (ranks 1 and 2 as one platform).**
+1. Demand outruns supply for a decade (AI data centres plus grid upgrades).
+2. Buyers have a strong reason to avoid Chinese supply.
+3. India is already trusted (transformer exports), and selling to Indian OEMs means no tariffs or shipping risk.
+4. Contract orders from a few large buyers (transformer, switchgear and data-centre companies), no dealer stock. Fits the lean model.
+5. Large enough to reach the US$100M scale on its own.
+
+**Sequence:** Year 1: transformer tanks and switchgear enclosures for Indian OEMs. Years 1-2: modular switchrooms and skids for data centres (India first, then AUS/UK through the same OEMs). Years 2-3: galvanised lattice towers and substation steel for Australian transmission contractors. Keep the US chassis and container specials as opportunistic tracks.
+
+**Avoid:** commodity structural steel (an import price war), solar mounting in Australia (local-content rules), wind towers to the US (India already faces US anti-dumping duties).
+
+Sources: https://transformerleadtimes.com/, https://datacentrereview.com/2026/06/why-the-electrical-switchroom-has-become-the-critical-path-in-data-centre-delivery/, https://www.marketsandmarkets.com/Market-Reports/prefabricated-power-skids-integrated-power-modules-market-218525838.html, https://www.thecore.in/opinion/the-plinth/data-centre-india-supply-chain-problems-862186, https://www.transgrid.com.au/media-publications/news-articles/nation-critical-humelink-project-marks-major-milestone-as-first-towers-rise/, https://www.industry.gov.au/sites/default/files/aip/2025-06/humelink_aip_plan_summary.docx, https://sunraysiadaily.com.au/news/6136916/local-steel-not-an-option-for-transmission-towers, https://www.indexbox.io/blog/machinery-for-sorting-mixing-agglomerating-shaping-or-moulding-of-mined-solids-australia-market-overview-2024-6/, https://fwpa.com.au/news/steel-and-other-non-wood-prefabricated-buildings-dominate-imports/, https://www.gtlaw.com/en/insights/2026/5/navy-shipbuilding-plan-signals-industrial-shift, https://www.marinelink.com/news/us-shipbuilding-tactical-strategy-ready-534119
