@@ -221,3 +221,22 @@ Sources: https://www.trade.gov/market-intelligence/australia-agricultural-machin
 **Recommendation:** #1 is the best fit: it's a chassis, which is our core skill. Build one certified prototype and approach US chassis pools and leasing companies within 12 months, before the window closes. Run #3 in parallel as low-risk domestic work to fill the factory.
 
 Sources: https://www.federalregister.gov/documents/2026/06/18/2026-12330/certain-chassis-and-subassemblies-thereof-from-mexico-thailand-and-the-socialist-republic-of-vietnam, https://www.usitc.gov/press_room/news_release/2026/er0520_68615.htm, https://www.theconveyor.co/p/itc-chassis-antidumping-duties, https://www.globaltrailermag.com/us-confirms-duties-on-chassis-imports, https://www.business-standard.com/budget/news/union-budget-2026-rs-10000-crore-container-manufacturing-scheme-india-126020100267_1.html, https://www.marineinsight.com/india-approves-rs-10000-crore-scheme-to-boost-domestic-shipping-container-manufacturing/, https://yourstory.com/2026/07/india-china-shipping-container-manufacturing-maersk, https://transformerleadtimes.com/, https://www.whalesbook.com/news/English/industrial-goodsservices/Indias-Transformer-Exports-Surge-Amid-Global-Supply-Shortage/69e5ebcdbca97ee1069398c3
+
+## Defence: steel products for the military (November 2026)
+
+**Verdict:** worth a slow, parallel track as a **tier-2 supplier of non-weapon fabricated steel**, starting in India. It is not a fast win: qualification takes 1-3 years, but government buyers pay reliably.
+
+**What we could make:** military-spec trailers (cargo, generator, water/fuel bowser chassis), ISO-container shelters and expandable shelters, field fortification (welded-mesh barrier units, steel anti-tank obstacles, revetments), vehicle subframes and racks. Later, with R&D and welding qualifications: armour-steel fabrication and bridging.
+
+| Rank | Market | Why | Watch-outs |
+|---|---|---|---|
+| 1 | **India (domestic)** | Defence exports hit a record ₹38,424 crore in FY26 (up 62.6%), 45% from private companies; target ₹50,000 crore by FY2029-30. "Make in India" lists push primes (public defence companies and private groups) to buy locally. | Vendor registration with each prime and defence public-sector company; welding and quality audits; tender cycles of 1-3 years. |
+| 2 | **Europe (rearmament)** | SAFE: €150bn in EU defence loans. India has an EU Security and Defence Partnership, so it can join common procurement, but non-EU content is capped at 35%. The Baltic Defence Line (by end-2027) and Poland's East Shield (by 2028) need obstacles, shelters and barriers. | Sell as a subcontractor to EU fabricators and primes, not direct. |
+| 3 | **Australia** | Ties to our existing market; Australia-India defence ties growing. | Needs Defence Industry Security Program (DISP) membership and a local prime partner. |
+| — | **USA: skip** | DFARS "specialty metals" rules require steel melted in the US or a qualifying country. India has not been on that list (check the current DFARS 225.003). Also Berry Amendment / Buy American rules and tariffs. | |
+
+**Export licences:** items specially designed for military use (including military trailers) need Indian export authorisation (SCOMET) before shipping abroad. Civil-derived items generally don't, but check each one.
+
+**First 12 months:** register as a vendor with 2-3 Indian primes; win one trial order for trailers or shelters; qualify welding to ISO 3834 / EN 1090 for European work. Keep it to one person plus R&D time so it doesn't slow the US chassis project.
+
+Sources: https://www.outlookindia.com/national/indias-defence-exports-hit-record-high-of-rs-38424-crore-in-fy26, https://www.thestatesman.com/india/india-defence-exports-fy26-rajnath-singh-record-growth-1503576915.html, https://www.consilium.europa.eu/en/policies/safe/, https://www.orfonline.org/expert-speak/india-eu-sdp-and-safe-new-delhi-s-potential-as-a-non-eu-partner, https://www.acquisition.gov/index%2Ephp/dfars/part-225-foreign-acquisition, https://www.law.cornell.edu/cfr/text/48/252.225-7009, https://euobserver.com/229079/dragons-teeth-and-ditches-inside-the-baltics-new-950km-defence-barrier-against-russia/, https://www.defensenews.com/global/europe/2026/02/20/estonia-begins-buying-hundreds-of-pop-up-bunkers-to-fortify-border-with-russia
