@@ -184,3 +184,28 @@ Researched November 2026. Australia is the anchor. New Zealand is next. After Ne
 **First move:** visit 3-4 of the smaller Hull-area builders and offer a trial batch of fully galvanised lodge or pod chassis as a second source.
 
 Sources: https://ep.alko-tech.com/bankside-patterson, https://www.alko-tech.com/en_gb/Vehicle-types-products/Chassis-for-holiday-homes, https://www.willerby.com/?p=7390, https://www.thencc.org.uk/industry-statistics/holiday-caravan/, https://statista.com/statistics/505354/caravan-holiday-home-products-manufactured-united-kingdom-uk, https://corpsignals.uk/hscode/871640.html
+
+## Other steel products: the shortlist (November 2026)
+
+The test for any new product: same machines, packs densely into a container, little or no road-vehicle approval, sold to buyers we already reach, hard for cheap imports to match on quality, and enough value per container.
+
+| Rank | Product | Fit | Why / watch-outs |
+|---|---|---|---|
+| 1 | **Livestock handling equipment** (panels, gates, crushes, ramps, yard kits) | Excellent | Same tube, welding and galvanising; no road approval; rural dealers we already target; AUS + NZ + UK farm markets. |
+| 2 | **Simple farm implements with no gearboxes** (rollers, harrows, box/grader blades, rippers, 3-point carry-alls, bale feeders, hay rings, troughs) | Very good | About 60% of Australian farm machinery is imported. Same rural channel as livestock gear. Start with items that have no moving parts; buy in any gearboxes. |
+| 3 | **Build-to-print kits for Australian builders** (trailer, tipper and truck body frames and subframes, made to their drawings) | Very good | Tippers are the largest freight-trailer segment. Local fabricators are short of welders and losing work to cheap imports. Contract volume, no stock. They fit and certify. |
+| 4 | **Range extensions** (horse floats, boat trailers, steel ute canopies, tool boxes) | Good, cheap | Not really new products: same approvals and dealers. Horse floats sell in AUS and the UK. |
+| 5 | **Steel mesh cages, stillages and logistics frames** | Fair | Australia has an anti-dumping case on Chinese welded mesh sheets, which keeps Chinese prices up. Sold to warehouses, which is a new channel. |
+| 6 | **Skip and hook-lift bins** | Fair | Big waste-industry demand, but heavy plate means containers hit the weight limit before they're full. Low value per container. |
+
+**Not recommended:**
+- **Solar mounting:** project-based, and Victorian local-content rules favour Australian steel.
+- **Mining platforms, walkways and handrails (AS 1657):** engineering and site liability; only as subcontract work.
+- **Pallet racking:** needs roll-forming machines and engineering to AS 4084.
+- **Scaffolding:** safety liability.
+- **Sheds and structural steel:** see above.
+- **Consumer goods (fire pits, BBQs):** retail channel, low value per container.
+
+**Suggested sequence:** caravan chassis (now) → livestock equipment (2027) → farm implements (2028, same buyers) → build-to-print kits (ongoing, whenever a contract appears). Range extensions any time a dealer asks.
+
+Sources: https://www.trade.gov/market-intelligence/australia-agricultural-machinery-attachments, https://www.agriculture.gov.au/about/news/snapshot-australian-ag-machinery-imports-nov-22, https://www.ibisworld.com/australia/industry/freight-trailer-manufacturing/5096/, https://www.industry.gov.au/sites/default/files/adc/public-record/2026-10/september-2026-monthly-status-report.pdf, https://www.pv-magazine-australia.com/2026/02/05/95-australian-made-steel-tracker-supply-chain-delivered-by-pvh, https://reneweconomy.com.au/nextracker-in-landmark-deal-with-bluescope-for-australian-made-solar-trackers/amp, https://www.edconsteel.com.au/articles/steel-and-metal-articles/as-1657-handrail-compliance-explained/
