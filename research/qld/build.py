@@ -32,11 +32,11 @@ M = {
     "lede_who": "Trailer businesses across Queensland we can approach",
     "warn_customers": "We don't know who your existing QLD wholesalers are. Stonegate in particular has QLD and Melbourne stores, so it could already be a customer.",
     "call_note": "These came from Yellow Pages with a phone number but no website we could read.",
-    "intro_dealer": ("I'm with Pinnacle Trailers. We're a steel fabrication company with our own factory in India, and we build "
-                     "galvanised and painted trailers that ship flat-packed to Australian dealers. Several Queensland "
+    "intro_dealer": ("I'm Div Bedi from Pinnacle Fabrications. We build Pinnacle Trailers in our own steel fabrication factory "
+                     "in India: galvanised and painted trailers that ship flat-packed to Australian dealers. Several Queensland "
                      "dealers already stock our range, and the response has been very strong."),
-    "intro_builder": ("I'm with Pinnacle Trailers. We're a steel fabrication company with our own factory in India, "
-                      "and we supply galvanised trailers and components to Queensland trailer businesses."),
+    "intro_builder": ("I'm Div Bedi from Pinnacle Fabrications. We run our own steel fabrication factory in India "
+                      "and supply galvanised trailers and components to Queensland trailer businesses."),
     "builder_local": "Australian-made",
     "compliance_bullet": "ADR-approved drawbars and CTA-approved couplings for trailers up to 3500 kg, with VINs supplied if you need them",
     "builder_compliance_bullet": "ADR-approved drawbars and CTA-approved couplings for trailers up to 3500 kg, with VINs supplied if needed",
@@ -48,7 +48,7 @@ M = {
     "proof_lede": "supplies our Queensland and Victorian dealers",
     "fine_compliance": "Drawbars are ADR approved and couplings CTA approved for trailers up to 3500 kg ATM. VINs supplied on request.",
     "bring": "and bring a weld cut-section and our mill certificates so you can see the build quality first-hand.",
-    "meeting_ask": "Would Tuesday 1 or Thursday 3 December work, or is there a better time for you?",
+    "meeting_ask": "Would Wednesday 9 or Thursday 10 December work, or is there a better time for you?",
     "csv": "qld_prospects.csv",
     "source": "Yellow Pages QLD, Nov 2026",
 }
@@ -113,6 +113,11 @@ STEPS = [
 ]
 
 
+SIGNATURE = ["Div Bedi", "Pinnacle Fabrications · Pinnacle Trailers", "Div@pinnaclefabrications.com"]
+OPT_OUT = "If you'd rather not hear from us, just reply \"unsubscribe\" and we won't email you again."
+CC = ["Darpan@pinnaclefabrications.com"]
+
+
 def esc(s) -> str:
     return html.escape(str(s or ""))
 
@@ -159,25 +164,31 @@ def email_for(p: dict) -> dict:
         ]
     if p.get("fleet"):
         bullets = ["Fleet pricing and flexible credit terms" if b.startswith("Flexible credit terms") else b for b in bullets]
-    sell = p.get("range_phrase", "you already sell")
+    sell = p.get("range_phrase", "that could suit your workshop" if p["tier"] == 3 else "you already sell")
+    short = p["company"].split(" (")[0]
     ask = M["meeting_ask"]
+    offer = (f"I've put together a short range proposal for {short}, built around the {p['range_line']} {sell}, "
+             "with photos of recent builds from our factory. Can I send it through?")
+    meet = f"If it looks useful, I'd welcome 30 minutes with you, {p['meeting']}. {ask}"
     body = "\n".join([
         greet, "",
         p["opener"], "",
         intro, "",
         lead,
         *[f"- {b}" for b in bullets], "",
-        f"I've attached a short range proposal built around the {p['range_line']} {sell}, with photos of recent builds from our factory.", "",
-        f"Could we find 30 minutes in the next couple of weeks? I'm happy to meet {p['meeting']} {M['bring']} {ask}", "",
-        "Kind regards,",
+        offer, "",
+        meet, "",
+        "Kind regards,", *SIGNATURE, "",
+        OPT_OUT,
     ])
     html_body = (
         f"<p>{esc(greet)}</p><p>{esc(p['opener'])}</p><p>{esc(intro)}</p><p>{esc(lead)}</p><ul>"
         + "".join(f"<li>{esc(b)}</li>" for b in bullets)
-        + f"</ul><p>I've attached a short range proposal built around the {esc(p['range_line'])} {esc(sell)}, with photos of recent builds from our factory.</p>"
-        f"<p>Could we find 30 minutes in the next couple of weeks? I'm happy to meet {esc(p['meeting'])} {esc(M['bring'])} {esc(ask)}</p><p>Kind regards,</p>"
+        + f"</ul><p>{esc(offer)}</p><p>{esc(meet)}</p>"
+        + "<p>Kind regards,<br>" + "<br>".join(esc(x) for x in SIGNATURE) + "</p>"
+        + f"<p><i>{esc(OPT_OUT)}</i></p>"
     )
-    return {"id": p["id"], "to": p.get("email"), "subject": subject, "body": body, "html": html_body,
+    return {"id": p["id"], "to": p.get("email"), "cc": CC, "subject": subject, "body": body, "html": html_body,
             "attachment": f"Pinnacle-Trailers-Range-{p['id']}.pdf"}
 
 
@@ -341,7 +352,7 @@ def catalogue_html(p: dict) -> str:
 </section>
 <section class="page">
   <div class="eyebrow">Proposed range for {company}</div>
-  <h2>Matched to the {esc(p['range_line'])} {esc(p.get('range_phrase', 'you already sell'))}</h2>
+  <h2>Matched to the {esc(p['range_line'])} {esc(p.get('range_phrase', 'that could suit your workshop' if p['tier'] == 3 else 'you already sell'))}</h2>
   <table><thead><tr><th>Model</th><th>Description</th><th>ATM</th><th>Best for</th></tr></thead>
   <tbody>{''.join(rows)}</tbody></table>
   <div class="cta"><h3>Next step: a 30-minute meeting</h3>

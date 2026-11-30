@@ -1,0 +1,27 @@
+{
+  "created": "2026-11-30",
+  "mailbox": "Div@pinnaclefabrications.com",
+  "cc": ["Darpan@pinnaclefabrications.com"],
+  "status": "awaiting approval",
+  "drafts": [
+    {"id": "wide-bay", "market": "QLD", "to": "sales@widebaytrailers.com.au", "outlook_id": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AM0B9bVCJNkWa55tYWJASLQAAAAC6WwAA"},
+    {"id": "stonegate", "market": "QLD", "to": "sales@stonegateindustries.com.au", "outlook_id": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AM0B9bVCJNkWa55tYWJASLQAAAAC6XQAA", "flag": "check not an existing customer"},
+    {"id": "trailers-down-under", "market": "QLD", "to": "info@trailersdownunder.com.au", "outlook_id": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AM0B9bVCJNkWa55tYWJASLQAAAAC6XwAA"},
+    {"id": "toowoomba-trailers", "market": "QLD", "to": "info@toowoombatrailers.com.au", "outlook_id": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AM0B9bVCJNkWa55tYWJASLQAAAAC6YQAA"},
+    {"id": "budget-trailers", "market": "QLD", "to": "budgettrailers7@bigpond.com", "outlook_id": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AM0B9bVCJNkWa55tYWJASLQAAAAC6YwAA"},
+    {"id": "the-trailer-shop", "market": "QLD", "to": "sales@thetrailershop.com.au", "outlook_id": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AM0B9bVCJNkWa55tYWJASLQAAAAC6ZQAA"},
+    {"id": "austrailers", "market": "QLD", "to": "sales@austrailersqld.com.au", "outlook_id": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AM0B9bVCJNkWa55tYWJASLQAAAAC6ZwAA"},
+    {"id": "australia-pacific-trailers", "market": "QLD", "to": "daniel@australiapacifictrailers.com.au", "outlook_id": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AM0B9bVCJNkWa55tYWJASLQAAAAC6aQAA"},
+    {"id": "sunshine-coast-trailers", "market": "QLD", "to": "info@sunshinecoasttrailers.com.au", "outlook_id": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AM0B9bVCJNkWa55tYWJASLQAAAAC6awAA"},
+    {"id": "topline-trailers", "market": "QLD", "to": "sales@toplinetrailers.com.au", "outlook_id": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AM0B9bVCJNkWa55tYWJASLQAAAAC6bQAA"},
+    {"id": "lucca-trailers", "market": "NZ", "to": "sales@luccatrailers.nz", "outlook_id": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AM0B9bVCJNkWa55tYWJASLQAAAAC6bwAA"},
+    {"id": "trade-tested", "market": "NZ", "to": "support@tradetested.co.nz", "outlook_id": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AM0B9bVCJNkWa55tYWJASLQAAAAC6cQAA"},
+    {"id": "auto-trailer", "market": "NZ", "to": "sales@autotrailer.co.nz", "outlook_id": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AM0B9bVCJNkWa55tYWJASLQAAAAC6cwAA"},
+    {"id": "hirepool", "market": "NZ", "to": "info@hirepool.co.nz", "outlook_id": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AM0B9bVCJNkWa55tYWJASLQAAAAC6dQAA"},
+    {"id": "hireace", "market": "NZ", "to": "info@hireace.co.nz", "outlook_id": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AM0B9bVCJNkWa55tYWJASLQAAAAC6dwAA"},
+    {"id": "farmlands", "market": "NZ", "to": "ask@farmlands.co.nz", "outlook_id": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AM0B9bVCJNkWa55tYWJASLQAAAAC6eQAA"},
+    {"id": "kea-trailers", "market": "NZ", "to": "sales@keatrailers.co.nz", "outlook_id": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AM0B9bVCJNkWa55tYWJASLQAAAAC6ewAA"},
+    {"id": "prescott-trailers", "market": "NZ", "to": "sales@prescotttrailers.co.nz", "outlook_id": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AM0B9bVCJNkWa55tYWJASLQAAAAC6fQAA"},
+    {"id": "trailerworx", "market": "NZ", "to": "info@trailerworx.co.nz", "outlook_id": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AM0B9bVCJNkWa55tYWJASLQAAAAC6fwAA"}
+  ]
+}
