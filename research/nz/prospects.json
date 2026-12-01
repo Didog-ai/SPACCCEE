@@ -202,8 +202,7 @@
       "phones": [
         "0800 69 88 33"
       ],
-      "email": null,
-      "email_note": "Their website blocks automated reading, so no email was collected. Check tufftrailers.co.nz or call.",
+      "email": "sales@tufftrailers.co.nz",
       "website": "https://www.tufftrailers.co.nz",
       "contact_name": null,
       "sells": "Fully welded hot-dip galvanised trailers (e.g. 7x4 with removable 800 mm cage), NZ-wide delivery, finance.",
@@ -352,10 +351,10 @@
       "phones": [
         "0800 627 222"
       ],
-      "email": null,
-      "email_note": "No email published. Call the head office and ask for the product manager for trailers and farm equipment.",
+      "email": "mark.sanger@powerfarming.co.nz",
+      "email_note": "From the Power Farming 'Our Team' page. CEO: tom.ruddenklau@powerfarming.co.nz; corporate sales: ahorrocks@powerfarming.co.nz",
       "website": "https://www.powerfarming.co.nz",
-      "contact_name": null,
+      "contact_name": "Mark Sanger (National Dealer Development Manager)",
       "sells": "Imports agricultural machinery brands and distributes them through its dealer network. Its dealers also sell trailers (e.g. Power Farming Northland is a Kea Trailers stockist).",
       "evidence": [
         "Website: distributes machinery brands \"through extensive dealer networks\"; \"an extensive nationwide network of 21 dealerships\", over 350 staff",

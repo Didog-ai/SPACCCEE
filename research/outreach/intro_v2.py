@@ -89,6 +89,25 @@ PLAN = {
                     ("builder", "in Auckland"), "galvanised chassis and standard sizes that could suit your workshop"),
 }
 
+# Added 1 Dec 2026 after the email search (send Tue 8 Dec, so meetings move a week later)
+LATE_ASK = "Worth 20 minutes on Wednesday 16 or Thursday 17 December to see if the numbers stack up?"
+PLAN.update({
+    "taylors-trailers": ("QLD", "import", "Your affordable box-trailer line sits alongside your own Cairns-built trailers. If that value line comes out of China, it carries the same risks as every dealer on a Chinese supply line: ",
+                         ("region", "Far North Queensland"), "the value box trailers and galvanised boat trailers you already sell"),
+    "dalby-trailers": ("QLD", "conditional", "Most trailers sold in Australia now come out of China. If your sales and hire stock does too, you're carrying the same risks as every dealer on a Chinese supply line: ",
+                       ("region", "The Western Downs"), "your galvanised cage, ATV and tipper trailers"),
+    "titanium-trailers": ("QLD", "conditional", "Most trailers, trays and canopies sold in Australia now come out of China. If part of your range does too, you're carrying the same risks as every dealer on a Chinese supply line: ",
+                          ("new", None), "the trailers and ute trays you sell across your four branches"),
+    "tuff-trailers-nz": ("NZ", "conditional", "Most trailers sold in New Zealand now come out of China. If part of your range does too, you're carrying the same risks as every dealer on a Chinese supply line: ",
+                         ("new", None), "your fully welded galvanised box and cage trailers"),
+    "power-farming": ("NZ", "conditional", "Most farm and utility trailers sold in New Zealand now come out of China. If the trailers your dealers sell do too, they're carrying the same risks as every dealer on a Chinese supply line: ",
+                      ("new", None), "a farm and plant trailer range your 21 dealerships could sell"),
+    "hans-trailers": ("QLD", "builder", "Hans has built trailers in Queensland for 60 years and offers contract manufacturing itself. When your own workshop is full, our factory can be the overflow.",
+                      ("builder", "in South-East Queensland"), "galvanised chassis and sub-assemblies that could suit your workshop"),
+})
+LATE = {"taylors-trailers", "dalby-trailers", "titanium-trailers", "tuff-trailers-nz", "power-farming", "hans-trailers"}
+GREET = {"australia-pacific-trailers": "Hi Daniel,", "power-farming": "Hi Mark,"}
+
 
 def esc(s):
     return html.escape(s, quote=False)
@@ -97,7 +116,7 @@ def esc(s):
 def build(p):
     market, kind, opener, (skind, region), rng = PLAN[p["id"]]
     short = p["company"].split(" (")[0]
-    greet = "Hi Daniel," if p["id"] == "australia-pacific-trailers" else f"Hi {short} team,"
+    greet = GREET.get(p["id"], f"Hi {short} team,")
     if kind == "builder":
         intro = ("I'm Div Bedi from Pinnacle Fabrications. We run our own steel fabrication factory in India and supply "
                  "trailer businesses in Australia" + (" and now New Zealand." if market == "NZ" else "."))
@@ -113,7 +132,7 @@ def build(p):
                    else f"{short}: before Chinese New Year shuts your supply")
     scarce = {"region": SCARCE_REGION.format(region=region or ""), "new": SCARCE_NEW.format(short=short),
               "builder": SCARCE_BUILDER.format(region=region or "")}[skind]
-    attach = f"I've attached a range proposal built around {rng}. {ASK}"
+    attach = f"I've attached a range proposal built around {rng}. {LATE_ASK if p['id'] in LATE else ASK}"
     text = "\n\n".join([greet, *paras, lead + "\n" + "\n".join(f"- {b}" for b in bullets), scarce, attach,
                         "Kind regards,\n" + "\n".join(SIG), OPT_OUT])
     body = (f"<p>{esc(greet)}</p>" + "".join(f"<p>{esc(x)}</p>" for x in paras)

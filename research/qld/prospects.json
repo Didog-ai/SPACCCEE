@@ -213,8 +213,7 @@
       "phones": [
         "0483 909 007"
       ],
-      "email": null,
-      "email_note": "No public email address. Use the website contact form or call.",
+      "email": "info@dalbytrailers.com.au",
       "website": "https://dalbytrailers.com.au",
       "contact_name": null,
       "sells": "Trailer sales, hire, parts and service. Sales stock: galvanised box trailers with cages (6x4 to 8x6 1400kg), ATV trailers with ramps, car trailers, flat tops, hydraulic tippers, cattle floats, cold-room trailers. Hire fleet of car, cage, flat top, tipper, enclosed and cattle trailers.",
@@ -291,8 +290,7 @@
       "phones": [
         "(07) 4032 1717"
       ],
-      "email": null,
-      "email_note": "No public email address on the site. Call, or use the contact page.",
+      "email": "sales@taylorstrailers.com.au",
       "website": "https://taylorstrailers.com.au",
       "contact_name": null,
       "sells": "Own Australian-made trailers plus brands KJM (box trailers), VRM custom off-road, and Mackay, Dunbier and Redco boat trailers. Sizes 6x4 to 12x7; drop side, flat bed, hydraulic tippers.",
@@ -390,21 +388,23 @@
       "id": "titanium-trailers",
       "company": "Titanium Trailers & Accessories",
       "tier": 2,
-      "priority": "Medium",
-      "est_containers_pm": 0.5,
-      "region": "Townsville",
-      "city": "Garbutt",
-      "address": "Unit 6, 66 Pilkington Street, Garbutt QLD 4814",
+      "priority": "Medium-High",
+      "est_containers_pm": 1,
+      "region": "Townsville / Rockhampton / Brisbane / Cairns",
+      "city": "Townsville (4 QLD branches)",
+      "address": "15 Leyland St, Garbutt (Townsville); 57 Park St, Park Avenue (Rockhampton); 29 Nestor Dr, Meadowbrook (Brisbane); 20 Franzmann St, Bungalow (Cairns)",
       "phones": [
+        "1300 495 337",
         "(07) 4410 9797"
       ],
-      "email": null,
-      "email_note": "No public email address found. Call, or use the website.",
+      "email": "sales@titaniumtrailers.com.au",
+      "email_note": "Branch emails also published: townsville@, brisbane@, rockhampton@, cairns@titaniumtrailers.com.au",
       "website": "https://www.titaniumtraileraccessories.com.au",
       "contact_name": null,
-      "sells": "Trailers and trailer accessories (detail not published on the pages we could read).",
+      "sells": "Trailers, ute trays, canopies, boat trailers and campers across four Queensland branches; daily deliveries to Mackay, Cairns, Townsville, Rockhampton and Brisbane.",
       "evidence": [
-        "Yellow Pages: Trailers & Trailer Parts, Garbutt (Townsville)"
+        "Website: \"Queensland's Trailer, Canopy & Trays Expert\"",
+        "Website: branches in Townsville, Rockhampton, Brisbane and Cairns; 1300 495 337"
       ],
       "sourcing": "Not stated.",
       "cater": "Little public detail. Qualify on the phone first (volumes, top models, current source), then send the range proposal.",
@@ -417,7 +417,8 @@
         "CG85",
         "TD105",
         "OR75",
-        "BT55"
+        "BT55",
+        "UT"
       ]
     },
     {
@@ -601,8 +602,8 @@
         "1300 511 447",
         "(07) 3281 3055"
       ],
-      "email": null,
-      "email_note": "No public email address. Use the contact form on hansgroup.com.au or call.",
+      "email": "sales@hansgroup.com.au",
+      "email_note": "From the Hans Trailers catalogue (Australian Made listing). Confirm it's current.",
       "website": "https://hansgroup.com.au",
       "contact_name": null,
       "sells": "Box, tandem, builders, car, plant, custom trailers, stock crates and Beef Boss livestock equipment; stockists across QLD (about 30 Yellow Pages stockist listings).",

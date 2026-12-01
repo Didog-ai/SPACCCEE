@@ -159,6 +159,54 @@
    "attach": "Pinnacle-Trailers-Range-trailerworx.pdf",
    "send_day": "Day 4 (Mon 7 Dec)",
    "outlook_id": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AM0B9bVCJNkWa55tYWJASLQAAAE--TwAA"
+  },
+  {
+   "id": "dalby-trailers",
+   "to": "info@dalbytrailers.com.au",
+   "subject": "Dalby Trailers: before Chinese New Year shuts your supply",
+   "attach": "Pinnacle-Trailers-Range-dalby-trailers.pdf",
+   "send_day": "Day 5 (Tue 8 Dec)",
+   "outlook_id": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AM0B9bVCJNkWa55tYWJASLQAAAFAJKAAA"
+  },
+  {
+   "id": "taylors-trailers",
+   "to": "sales@taylorstrailers.com.au",
+   "subject": "Taylors Trailers: before Chinese New Year shuts your supply",
+   "attach": "Pinnacle-Trailers-Range-taylors-trailers.pdf",
+   "send_day": "Day 5 (Tue 8 Dec)",
+   "outlook_id": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AM0B9bVCJNkWa55tYWJASLQAAAFAJKgAA"
+  },
+  {
+   "id": "titanium-trailers",
+   "to": "sales@titaniumtrailers.com.au",
+   "subject": "Titanium Trailers & Accessories: before Chinese New Year shuts your supply",
+   "attach": "Pinnacle-Trailers-Range-titanium-trailers.pdf",
+   "send_day": "Day 5 (Tue 8 Dec)",
+   "outlook_id": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AM0B9bVCJNkWa55tYWJASLQAAAFAJLAAA"
+  },
+  {
+   "id": "hans-trailers",
+   "to": "sales@hansgroup.com.au",
+   "subject": "Extra fabrication capacity for Hans Trailers in 2027",
+   "attach": "Pinnacle-Trailers-Range-hans-trailers.pdf",
+   "send_day": "Day 5 (Tue 8 Dec)",
+   "outlook_id": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AM0B9bVCJNkWa55tYWJASLQAAAFAJLgAA"
+  },
+  {
+   "id": "tuff-trailers-nz",
+   "to": "sales@tufftrailers.co.nz",
+   "subject": "Tuff Trailers: before Chinese New Year shuts your supply",
+   "attach": "Pinnacle-Trailers-Range-tuff-trailers-nz.pdf",
+   "send_day": "Day 5 (Tue 8 Dec)",
+   "outlook_id": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AM0B9bVCJNkWa55tYWJASLQAAAFAJMAAA"
+  },
+  {
+   "id": "power-farming",
+   "to": "mark.sanger@powerfarming.co.nz",
+   "subject": "Power Farming New Zealand: before Chinese New Year shuts your supply",
+   "attach": "Pinnacle-Trailers-Range-power-farming.pdf",
+   "send_day": "Day 5 (Tue 8 Dec)",
+   "outlook_id": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AM0B9bVCJNkWa55tYWJASLQAAAFAJMgAA"
   }
  ]
 }
