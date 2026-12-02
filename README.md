@@ -25,6 +25,7 @@ The bot **never sends anything or contacts anyone**. Emails and messages are sav
 | [09-expansion](playbook/09-expansion.md) | The next product (livestock handling equipment) and the next country (New Zealand), with the research behind them |
 | [10-business-model](playbook/10-business-model.md) | The lean way to scale: factory-direct containers, one stocking partner per country, contract customers, no owned warehouses |
 | [11-uk-base](playbook/11-uk-base.md) | Setting up a London base: company structure, the owner's visa route, tax flags, CBAM, and the EU expansion plan |
+| [12-brand](playbook/12-brand.md) | Building one steel brand with the owner as its face: where it pays, the checkable brand promise, risks and the order of work |
 
 ## Setup (once)
 
