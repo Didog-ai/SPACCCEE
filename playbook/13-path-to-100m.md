@@ -72,3 +72,22 @@ The owner can't run five factories and five countries. Hire in this order:
 - **Customer concentration:** no single customer above about 30% of revenue.
 - **A quality failure** at an OEM: approvals take a year to win and a day to lose.
 - **Doing everything at once:** the order matters. Contracts first, capacity second, countries third.
+
+## Target customers for tanks and enclosures (December 2026)
+
+**Who we sell to:** the companies that build transformers and switchgear. We sell to their **supply chain / vendor development** team, not to utilities. Utilities (POWERGRID, state distribution companies) buy the finished transformer. Their tenders drive the demand, and for large utility transformers they may also need to approve key sub-suppliers (check).
+
+**Demand:** India added 113,013 MVA of grid transformer capacity in FY26 (90% of target); the FY27 target is 158,339 MVA. Transformer deliveries run 11-15 months at 220 kV and 20-24 months at 765 kV.
+
+| Tier | Customers | What they'd buy | Why now | Priority |
+|---|---|---|---|---|
+| **A. Mid-size and distribution transformer makers** | Supreme Power Equipment (second plant Feb 2026), Voltamp, Shilchar, Atlanta Electricals, Indo Tech, Bharat Bijlee, plus hundreds of smaller makers supplying state utilities | Distribution and medium tanks, covers, conservators, cable boxes | Smaller tanks, high volume, faster approval; many lack fabrication capacity | **Start here** |
+| **B. Switchgear makers** | Schneider Electric India (₹623 crore Telangana expansion) and Lauritz Knudsen (Schneider-owned), CG Power (Nashik switchgear expansion), Siemens Energy India (switchgear expansion, Chhatrapati Sambhajinagar), ABB India, Siemens Ltd, Lucy Electric, Eaton, Legrand | Enclosures, kiosks, frames, packaged-substation housings | Needs precision sheet metal and powder coating | Start in parallel if we have (or partner for) sheet-metal capacity |
+| **C. Large power transformer makers** | **Hitachi Energy** (₹2,000 crore new large-transformer plant in Karjan, Vadodara, due FY28), **Siemens Energy India** (₹2,060 crore, about 30,000 MVA more, 2030-32), GE Vernova T&D India (₹701 crore POWERGRID order), CG Power (₹444 crore POWERGRID order; ₹393 crore capex), Toshiba T&D India, Hyosung T&D India, BHEL, Transformers & Rectifiers (TARIL, which is investing in its own components) | Large power-transformer tanks and structures | Biggest value; new plants need vendors lined up before they open | **Strategic:** start conversations now for Hitachi's Karjan plant; deliver once we have heavy cranes and vacuum testing |
+| **D. Data-centre and packaged-substation builders** | Vertiv, Schneider, Eaton and packaged-substation makers | Modular switchroom shells, skids, kiosks | Data-centre boom | Year 2 |
+
+**Geography:** the clusters are Gujarat (Vadodara area), Maharashtra (Nashik, Chhatrapati Sambhajinagar, Mumbai/Pune), Telangana (Hyderabad) and Chennai. Tanks are bulky, so customers within trucking distance of our factory come first.
+
+**Who to contact:** head of supply chain, vendor development manager or strategic sourcing lead at each plant, not head office sales.
+
+Sources: https://www.hitachienergy.com/news-and-events/press-releases/2026/06/hitachi-energy-secures-india-s-grid-future-with-major-manufacturing-expansion, https://www.pv-magazine-india.com/2026/06/12/hitachi-energy-to-build-large-power-transformer-factory-in-vadodara-with-inr-2000-crore-investment/, https://greentechlead.com/power/transformer-orders-in-2026-ge-vernova-hitachi-energy-and-hd-hyundai-electric-capture-power-demand-55939?noamp=mobile, https://www.outlookbusiness.com/spotlight/news-wire/india-adds-113013-mva-grid-transformation-capacity-in-fy26-meets-90-of-cea-target, https://www.mercomindia.com/supply-chain-shortages-and-inflation-delay-power-transmission-projects, https://mercomindia.com/clean-energy-expansion-spurs-transmission-manufacturing-demand, https://www.energetica-india.net/news/cg-power-approves-inr-392-93-crore-capex-for-manufacturing-expansion, https://www.industrialautomationindia.in/news/cg-power-commissions-ehv-switchgear-facility, https://www.datamintelligence.com/research-report/india-switchgear-market
