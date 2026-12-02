@@ -1,0 +1,73 @@
+# The Fastest Path to US$100M
+
+Written December 2026. It pulls together 09-expansion, 10-business-model, 11-uk-base and 12-brand. All figures are illustrative until we know real prices, margins and tonnage per container.
+
+## The answer in one line
+
+**Win a few huge contracts in electrification steel, buy factories instead of building them, and fund growth with customer advances and export finance. Trailers and the brand become the cash-and-reputation engine, not the main bet.**
+
+Organic dealer growth gets to US$100M in 10 years at best (about 1 in 10 odds; see the earlier analysis). This route aims for **5-7 years**, because each contract is worth what hundreds of dealers would be.
+
+## The five levers, in order of speed
+
+### 1. Anchor contracts (the biggest lever)
+
+- One supply contract with a global transformer or switchgear maker in India (Hitachi Energy, Siemens Energy, GE Vernova, Schneider, ABB, CG Power and others) can be worth **US$10-30M a year** in tanks and enclosures.
+- They're short of capacity (US power transformers take about 128 weeks), so they'll **sign multi-year deals and often pay advances to lock in capacity**. That funds our growth.
+- Target: 3-4 anchor customers by year 3.
+
+### 2. Buy capacity, don't build it
+
+- India has thousands of small fabrication firms. **Acquiring or partnering with 2-4 of them** gives instant capacity, welders, approvals and customers. Building a new plant takes 2-3 years.
+- Rough maths: US$100M of fabricated electrical steel is about **25,000-50,000 tonnes a year** at an assumed US$2,000-4,000 per tonne. That's several times our current factory.
+- Order: partner first (build to our drawings under our quality control), then acquire the best partners.
+
+### 3. Capital: other people's money first
+
+1. **Customer advances** on anchor contracts.
+2. **Working-capital lines and export finance:** India Exim Bank, ECGC credit insurance, invoice finance (see 10-business-model).
+3. **Government support:** India's ₹10,000 crore container manufacturing scheme if we do container specials, plus any electrical-equipment manufacturing incentives (check what applies).
+4. **Growth equity** (an investor) only once anchor contracts are signed. Signed contracts raise the valuation, so raise after them, not before.
+
+### 4. Approvals early (they're the gate to every big order)
+
+- Vendor approval with 2-3 OEMs (welding procedures, pressure/leak testing, paint and galvanising audits).
+- ISO 9001, ISO 3834, then EN 1090 for EU structural steel (11-uk-base).
+- Treat approvals as sales work: each one unlocks a customer.
+
+### 5. A management team
+
+The owner can't run five factories and five countries. Hire in this order:
+1. **COO / plant head in India** (runs the factories, so the owner can sell).
+2. **Key-account director for OEM contracts.**
+3. **Head of quality** (approvals and audits).
+4. **CFO** (financing, acquisitions, investor readiness).
+
+**Timing of the London move:** the fastest money is with OEMs in India. Hire the India COO and land the first anchor contract **before** relocating, so the move doesn't stall the core.
+
+## Illustrative revenue mix at US$100M (year 5-7)
+
+| Line | Revenue | Notes |
+|---|---|---|
+| Transformer tanks and switchgear enclosures (Indian OEMs, for export) | ~US$45M | 3-4 anchor contracts |
+| Data-centre modular switchrooms and skids (India, then AUS/UK) | ~US$20M | Same OEMs plus data-centre builders |
+| Transmission and substation steel (Australia, later UK/EU) | ~US$15M | Power-line contractors already buy overseas |
+| Branded trailers, caravan chassis, livestock and farm gear (AUS/NZ/UK) | ~US$15M | The brand and cash engine |
+| US container chassis (while the tariff window lasts) | ~US$5M | Opportunistic |
+| **Total** | **~US$100M** | |
+
+## The plan
+
+| When | Moves | Checkpoint |
+|---|---|---|
+| **Next 90 days** | Confirm real margins. Start vendor approval with 3 OEMs. Shortlist 5 fabricators to partner with or buy. Talk to Exim Bank / banks about working-capital lines. Recruit the India COO. | 3 OEM approval processes running |
+| **Year 1 (2027)** | First tank/enclosure orders. 1-2 partner factories. Trailers to 10-20 containers/month on the lean model. File trademarks; launch the brand. | US$10-15M run-rate; 1 anchor contract |
+| **Years 2-3** | 3-4 anchor contracts. First acquisition. Data-centre skids. Australian transmission steel. Owner moves to London; UK company live. Raise growth equity. | US$30-50M run-rate |
+| **Years 4-6** | Second acquisition. EU sales (once the EU-India deal is in force). Scale data-centre work in AUS/UK/EU. | US$100M |
+
+## What would kill it
+
+- **Thin margins:** if tanks or enclosures earn under about 10-12% net, growth eats cash. Price for value; the shortage gives pricing power.
+- **Customer concentration:** no single customer above about 30% of revenue.
+- **A quality failure** at an OEM: approvals take a year to win and a day to lose.
+- **Doing everything at once:** the order matters. Contracts first, capacity second, countries third.

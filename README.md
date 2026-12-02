@@ -26,6 +26,7 @@ The bot **never sends anything or contacts anyone**. Emails and messages are sav
 | [10-business-model](playbook/10-business-model.md) | The lean way to scale: factory-direct containers, one stocking partner per country, contract customers, no owned warehouses |
 | [11-uk-base](playbook/11-uk-base.md) | Setting up a London base: company structure, the owner's visa route, tax flags, CBAM, and the EU expansion plan |
 | [12-brand](playbook/12-brand.md) | Building one steel brand with the owner as its face: where it pays, the checkable brand promise, risks and the order of work |
+| [13-path-to-100m](playbook/13-path-to-100m.md) | The fastest route to US$100M: anchor contracts, buying capacity, financing, approvals and the team, with a year-by-year plan |
 
 ## Setup (once)
 
