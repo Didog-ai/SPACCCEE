@@ -21,6 +21,7 @@ Organic dealer growth gets to US$100M in 10 years at best (about 1 in 10 odds; s
 - India has thousands of small fabrication firms. **Acquiring or partnering with 2-4 of them** gives instant capacity, welders, approvals and customers. Building a new plant takes 2-3 years.
 - Rough maths: US$100M of fabricated electrical steel is about **25,000-50,000 tonnes a year** at an assumed US$2,000-4,000 per tonne. That's several times our current factory.
 - Order: partner first (build to our drawings under our quality control), then acquire the best partners.
+- **These are steel fabricators, not transformer makers.** We make the steel parts (tanks, enclosures, frames); the transformer and switchgear makers are our customers. The best targets are fabricators **already on an OEM's approved-vendor list** (tank, radiator, enclosure and panel shops near OEM plants), because buying one brings the approval and the customer with it. Don't buy a transformer maker: that's an electrical-engineering business with test labs and electrical steel supply, a different game.
 
 ### 3. Capital: other people's money first
 
