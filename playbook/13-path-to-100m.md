@@ -91,3 +91,27 @@ The owner can't run five factories and five countries. Hire in this order:
 **Who to contact:** head of supply chain, vendor development manager or strategic sourcing lead at each plant, not head office sales.
 
 Sources: https://www.hitachienergy.com/news-and-events/press-releases/2026/06/hitachi-energy-secures-india-s-grid-future-with-major-manufacturing-expansion, https://www.pv-magazine-india.com/2026/06/12/hitachi-energy-to-build-large-power-transformer-factory-in-vadodara-with-inr-2000-crore-investment/, https://greentechlead.com/power/transformer-orders-in-2026-ge-vernova-hitachi-energy-and-hd-hyundai-electric-capture-power-demand-55939?noamp=mobile, https://www.outlookbusiness.com/spotlight/news-wire/india-adds-113013-mva-grid-transformation-capacity-in-fy26-meets-90-of-cea-target, https://www.mercomindia.com/supply-chain-shortages-and-inflation-delay-power-transmission-projects, https://mercomindia.com/clean-energy-expansion-spurs-transmission-manufacturing-demand, https://www.energetica-india.net/news/cg-power-approves-inr-392-93-crore-capex-for-manufacturing-expansion, https://www.industrialautomationindia.in/news/cg-power-commissions-ehv-switchgear-facility, https://www.datamintelligence.com/research-report/india-switchgear-market
+
+## Export-only version (owner prefers not to sell in India, December 2026)
+
+**Verdict:** yes, these products export, but only some of them ship efficiently.
+
+| Product | Export fit | Evidence / notes |
+|---|---|---|
+| **Galvanised transmission towers, monopoles, substation structures** | **Excellent**: bundles of angle and plate ship densely by the tonne | Indian makers already export: Skipper won tower and monopole export orders for Australia (Sept 2026); KEC won tower supply in Australia and its largest-ever US tower order (June 2026). They're also the main competition: target smaller packages, distribution poles and substation structures, or subcontract to them. |
+| **Switchgear and kiosk enclosures as flat-pack kits** | **Very good**: panels ship flat in containers, assembled by the customer or a local partner | Our flat-pack container model applies directly. Customers: switchgear makers, kiosk and packaged-substation builders, panel builders abroad. |
+| **Distribution and medium transformer tanks** | **Good** for markets a short sail away | Tanks are already traded internationally: about 60% of US tank supply comes from India, Spain, Mexico, Turkey and China. Tanks are mostly air, so freight is costly over long distances. |
+| **Large power-transformer tanks** | **Poor** for export | Huge, heavy, tied to the factory's schedule. Leave to suppliers near the transformer plant. |
+
+**Export markets, in order:**
+1. **Middle East (UAE, Saudi Arabia):** a few days' sail from Gujarat; India-UAE CEPA gives low or zero duty; Saudi energised 131 transmission transformers and 49 substations in H1 2026; Dubai is building 65 new 132 kV substations; data centres are waiting on electrical equipment. Watch Saudi local-content rules. Saudi HV switchgear is mostly gas-insulated (not our product), but MV/LV enclosures, kiosks and structures are steel.
+2. **Australia:** 0% duty, our existing base, transmission build-out buying towers overseas.
+3. **UK:** 0% duty under CETA; National Grid's £59bn supply-chain frameworks. UK CBAM covers steel structures (towers) from January 2027.
+4. **EU:** after the EU-India deal (mid-2027 est.); needs EN 1090 and CBAM data. Turkey is the main competitor for tanks.
+5. **USA: skip.** Steel tanks face a 50% steel tariff plus India-specific tariffs.
+
+**Honest trade-off:** foreign factories are slower to approve a new supplier, and they audit remotely or by visit. One small "reference" order with a global maker's Indian plant can speed up approval at its plants abroad, since some of these companies qualify suppliers globally. Worth considering even if India isn't a target market.
+
+**Export-led start:** flat-pack enclosure kits and galvanised substation structures to the UAE/Saudi and Australia first, then distribution tanks to the Middle East.
+
+Sources: https://transformer-technology.com/article-hub/the-broader-impact-of-tariffs-on-the-power-sector-and-beyond/, https://www.energetica-india.net/news/skipper-secures-inr-797-crore-t-and-d-orders, https://www.freepressjournal.in/business/kec-international-bags-1754-crore-orders-us-transmission-tower-supply-drives-fresh-wins, https://www.outlookbusiness.com/corporate/kec-international-bags-1303-cr-orders-in-india-overseas-markets, https://www.datamintelligence.com/blogs/middle-east-transformer-shortage-manufacturing-lead-times, https://www.khaleejtimes.com/business/asian-manufacturers-to-support-uaes-push-for-power-grid-expansion, https://guest.meed.com/renewables-to-drive-saudi-switchgear-expansion, https://www.datamintelligence.com/blogs/gcc-ai-data-centers-grid-infrastructure-demand, https://hrcak.srce.hr/file/464344, https://www.bloomberg.com/news/articles/2024-12-13/transformer-supply-shortage-sparks-expansion-for-turkey-s-astor
