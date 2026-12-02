@@ -115,3 +115,18 @@ Sources: https://www.hitachienergy.com/news-and-events/press-releases/2026/06/hi
 **Export-led start:** flat-pack enclosure kits and galvanised substation structures to the UAE/Saudi and Australia first, then distribution tanks to the Middle East.
 
 Sources: https://transformer-technology.com/article-hub/the-broader-impact-of-tariffs-on-the-power-sector-and-beyond/, https://www.energetica-india.net/news/skipper-secures-inr-797-crore-t-and-d-orders, https://www.freepressjournal.in/business/kec-international-bags-1754-crore-orders-us-transmission-tower-supply-drives-fresh-wins, https://www.outlookbusiness.com/corporate/kec-international-bags-1303-cr-orders-in-india-overseas-markets, https://www.datamintelligence.com/blogs/middle-east-transformer-shortage-manufacturing-lead-times, https://www.khaleejtimes.com/business/asian-manufacturers-to-support-uaes-push-for-power-grid-expansion, https://guest.meed.com/renewables-to-drive-saudi-switchgear-expansion, https://www.datamintelligence.com/blogs/gcc-ai-data-centers-grid-infrastructure-demand, https://hrcak.srce.hr/file/464344, https://www.bloomberg.com/news/articles/2024-12-13/transformer-supply-shortage-sparks-expansion-for-turkey-s-astor
+
+## When to start: container gates (December 2026)
+
+Real numbers from the owner: **15k-35k profit per container at about 30-40% margin** (about 70k revenue per container on average), **4 containers/month** today. Assumed AUD, before overheads.
+
+| Containers/month | Profit/month (at ~25k avg) | Profit/year | What to do about electrification steel |
+|---|---|---|---|
+| **4 (today)** | ~100k | ~1.2m | **Free validation only:** desk research, 10 conversations with Middle East / Australian buyers, quote 1-2 jobs we can already make (galvanised substation structures). No new hires or equipment. |
+| **8** | ~200k | ~2.4m | Hire the plant head/COO so trailers run without the owner day to day. |
+| **10-12, steady for 3 months** | ~250-300k | ~3-3.6m | **Start properly:** spend about 10-15% of profit (~30-45k/month) on the new line: one key-account person, vendor audits, samples, trips. |
+| **15-20 (factory nearly full)** | ~375-500k | ~4.5-6m | **Commit capital:** partner factories or equipment for the new line. Growth needs new capacity now anyway, so point it at diversification. |
+
+**Why not sooner:** trailers earn 30-40%. OEM fabrication (tanks, enclosures) is usually priced per kilogram against tough buyers and likely earns less. Filling the factory with trailers (4 → 20) roughly multiplies profit by 5 with no new approvals or equipment. That's the cheapest growth available. The new line is a second engine, started once the first can pay for it.
+
+**Why not later:** approvals take 12-18 months, so validation should start now at no cost, and real spending at 10-12/month means the second engine is ready about when the trailer factory fills up.

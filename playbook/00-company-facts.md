@@ -17,6 +17,7 @@ The bot treats this file as the truth about Innovatix. Keep it current. Anything
 | Trials | We can send sample units, or one container on trial terms. |
 | Credit terms | We offer credit: wholesalers can pay when they sell the trailers. |
 | Capacity | Up to **20 containers/month** now. Current volume is about **4/month**, so we have plenty of room to grow. |
+| Margin per container | **15k-35k profit per container, about 30-40% margin**, depending on the trailer mix (owner, Dec 2026). Implies roughly 40k-115k revenue per container, about 70k on average. Currency and whether this is before or after overheads: TO CONFIRM (assumed AUD, before overheads). |
 | Current customers | 4-5 wholesalers in **QLD** and **VIC (Melbourne)**. No exclusive territories. |
 | Why they buy | Price, quality and lead time. Many are tired of the steel quality on Chinese trailers and want a second source because of tariff and supply risk. |
 | Sales team | The owner. They visit dealers and attend shows in person. |
@@ -26,7 +27,6 @@ The bot treats this file as the truth about Innovatix. Keep it current. Anything
 - **Lead time.** Weeks from order to factory dispatch, plus sea freight to Brisbane/Melbourne/Sydney/Fremantle. Measure it on the next 3 orders.
 - **Price list.** Landed AUD price per model, ex-port or delivered, by container quantity.
 - **Container capacity.** How many trailers of each model fit in a 40ft HC container.
-- **Typical gross margin per container.** Needed to set the marketing budget and credit limits.
 - **Compliance paperwork.** What each buyer receives: ADR compliance documents, RAV (Register of Approved Vehicles) entry or approval numbers, VIN plates, assembly instructions. Who is the legal "manufacturer/importer" on record?
 - **Steel specs.** Grades (for example equivalent to AS/NZS 3679 / 1163), galvanising standard and coating thickness (hot-dip to AS/NZS 4680?), axle, coupling, brake and light suppliers.
 - **Warranty.** Length, what's covered, and who handles claims in Australia.
