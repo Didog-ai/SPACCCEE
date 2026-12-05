@@ -28,6 +28,7 @@ The bot **never sends anything or contacts anyone**. Emails and messages are sav
 | [12-brand](playbook/12-brand.md) | Building one steel brand with the owner as its face: where it pays, the checkable brand promise, risks and the order of work |
 | [13-path-to-100m](playbook/13-path-to-100m.md) | The fastest route to US$100M: anchor contracts, buying capacity, financing, approvals and the team, with a year-by-year plan |
 | [14-master-plan](playbook/14-master-plan.md) | **Start here.** The one-page plan: four phases driven by container gates, the money at each gate, and the decisions needed |
+| [15-becoming-a-supplier](playbook/15-becoming-a-supplier.md) | How to get approved by big companies: the 10-step process, certifications, the supplier pack, registers and export target companies |
 
 ## Setup (once)
 
