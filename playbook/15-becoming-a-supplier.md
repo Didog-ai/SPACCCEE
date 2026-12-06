@@ -104,3 +104,39 @@ Vertiv, Schneider, Eaton: prefabricated power modules and switchrooms.
 - Dubai electrical vendor list (2026): https://dmpmedia.dm.gov.ae/uploads/2026/07/Electrical_Vendors_New.pdf
 - Wilson Transformer Company: https://wtc.com.au/our-company/, https://www.powertrans.com.au/suppliers_directory/wilson-transformer-company-purchasing-directory/, https://gateway.icn.org.au/supplier/view/83212/58d07f823e288
 - Australian switchgear listing (NOJA Power): https://www.energymagazine.com.au/electricity/transformers-and-switchgear/
+
+## Getting in the door: contacts, middlemen and inside champions (December 2026)
+
+### Best ways in, strongest first
+
+1. **A warm introduction.** Ask the people who already sell to these companies: our steel mills, galvanisers, paint and welding-consumable suppliers, freight forwarders, and existing customers. They know the buyers and can introduce us.
+2. **The company's sourcing team in India.** Global companies use India-based buyers to find suppliers for their plants worldwide. For example, a Siemens posting describes monitoring the Indian market to bring new suppliers into its purchasing portfolio, and Siemens Energy India recruits people to identify, qualify and onboard power-transformer suppliers. Ask for the team that sources for **export or global plants**: we stay export-only, but they're the door.
+3. **Trade shows where buyers go to find suppliers:**
+   - **CWIEME Berlin, 27-29 April 2027** (organiser's dates; some listings say May): the main show for the transformer and electrical-equipment supply chain. Walk it first.
+   - **Middle East Energy, 11-13 May 2027**, Dubai Exhibition Centre, Expo City: about 1,900 exhibitors; the Gulf grid buyers.
+   - Elecrama (India) draws overseas buyers too.
+4. **LinkedIn, aimed at the right titles at the right plant:** supplier development engineer, category manager (fabrication/sheet metal/steel structures), strategic sourcing manager, plant quality manager. Send a 3-line message plus a 1-page capability statement and factory video. Engineers specify; procurement signs. Win the engineer first.
+5. **Supplier portals and registers** (ICN Gateway, Achilles UVDB, company portals): needed, but rarely enough on their own.
+
+### Middlemen and organisations that help
+
+| Type | What they do | How to use them |
+|---|---|---|
+| **Commission sales agents / manufacturers' representatives** in the target country | Already know the buyers; paid a % per order | Written contract, disclosed to the customer, anti-bribery clause, background checks. Common and expected in the Gulf; Saudi Arabia has its own commercial agency rules. |
+| **EEPC India** (Engineering Export Promotion Council) | Buyer-seller meets in India and abroad, hosted-buyer programmes, overseas trade fairs; flagship shows INDEE and IESS | Join as a member; ask about subsidised stalls and delegations to the Gulf, Australia, the UK and the EU. |
+| **Indian embassies' commercial wings** | Lists of local buyers, introductions, event calendars | Email the commercial wing in Riyadh, Abu Dhabi/Dubai, Canberra, London. |
+| **ICN (Australia)** | Matches suppliers to major projects | Register on ICN Gateway and talk to an ICN adviser about transmission projects. |
+| **Industry associations** | Member lists = target lists; events | IEEMA (India's electrical makers), BEAMA (UK), ZVEI (Germany), Energy Networks Australia, CIGRE. |
+| **EPC contractors** (who build substations and power lines) | Buy structures and enclosures for projects | A route in where an OEM is closed. |
+| **Supply-chain / market-entry consultants**, often ex-procurement people | Open doors, prepare us for audits | Pay a fixed fee or retainer for specific deliverables; check references. |
+
+### Getting someone inside to champion us (legitimately)
+
+- **Supplier development engineers are paid to find good new suppliers.** Make them look good: solve their real problem (lead time, a single-source risk, capacity), deliver a flawless first sample, answer within 24 hours.
+- **Hire people who used to work there:** a former procurement, quality or supplier-development manager as key-account manager or adviser. They know the process and the people. Respect their confidentiality and non-compete obligations.
+- **Lead with the engineer, not the buyer:** an engineer who wants our part pulls procurement along.
+- **Offer something low-risk:** a free or at-cost first-article sample, a capacity reservation, a site visit.
+
+**Never:** pay, gift or promise anything to an employee of the customer, or use an undisclosed "fixer". That's bribery under the UK Bribery Act, the US FCPA and Indian law, breaches every big company's supplier code, and gets us blacklisted for good.
+
+Sources: https://berlin.cwiemeevents.com/articles/cwieme-berlin-2027-save-the-date, https://www.wam.ae/en/article/c2tl9ek-middle-east-energy-hold-2027-edition-dubai, https://www.eepcindia.org/brief-profile, https://jobs.siemens.com/en_US/externaljobs/JobDetail/513155, https://jobs.siemens-energy.com/ja_JP/jobs/FolderDetail/Buyer-Instrumentation/282900, https://machinist.in/2025/08/siemens-energy-opens-new-office-and-engineering-centre-in-bangalore/
