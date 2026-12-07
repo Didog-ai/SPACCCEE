@@ -76,3 +76,11 @@ Kiosks are **not sold through wholesalers**. The buyers are package-substation a
 | UK | National Grid (NGED) | Planned tender for GRP and anti-vandal steel substation enclosures (notice Sep 2026) – sell to its suppliers |
 
 South African makers and UK GRP specialists may be **competitors** as well as buyers. Pitch them on overflow and on steel versions they don't make.
+
+**Caveat: most of these makers build their own housings in-house.** They buy from outside when:
+- their sheet-metal shop is full (the DEWA/Saudi boom);
+- their in-house cost is above our landed price (UAE labour and overheads vs India);
+- they want to focus on electrical assembly and testing;
+- they need simple parts: base frames, roofs, doors, louvres, cable trench covers.
+
+**Qualify on the first call:** "Do you make your housings in-house or buy them? Is your sheet-metal shop your bottleneck?" Job ads for press-brake or powder-coat staff point to in-house work. Best targets are **assemblers without their own metal shop** and makers who are short of capacity. Expect resistance from their factory manager. Pitch overflow and standard sizes, not a full takeover.
