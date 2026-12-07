@@ -140,3 +140,38 @@ Vertiv, Schneider, Eaton: prefabricated power modules and switchrooms.
 **Never:** pay, gift or promise anything to an employee of the customer, or use an undisclosed "fixer". That's bribery under the UK Bribery Act, the US FCPA and Indian law, breaches every big company's supplier code, and gets us blacklisted for good.
 
 Sources: https://berlin.cwiemeevents.com/articles/cwieme-berlin-2027-save-the-date, https://www.wam.ae/en/article/c2tl9ek-middle-east-energy-hold-2027-edition-dubai, https://www.eepcindia.org/brief-profile, https://jobs.siemens.com/en_US/externaljobs/JobDetail/513155, https://jobs.siemens-energy.com/ja_JP/jobs/FolderDetail/Buyer-Instrumentation/282900, https://machinist.in/2025/08/siemens-energy-opens-new-office-and-engineering-centre-in-bangalore/
+
+## Tender scan — 7 Dec 2026 (ICN, EEPC, Indian missions)
+
+**Bottom line:** the real opportunities are on **ICN Gateway (Australia)**, in grid and renewables steel. EEPC and the Indian embassies/high commissions had **nothing relevant**: their tender pages cover the mission's own purchases or Indian government (BHEL etc.) buying.
+
+### ICN Gateway: worth an EOI
+Free ICN capability profile needed first. Dates and status must be checked on each page after logging in.
+
+| Project | Steel packages | Status seen | Fit |
+|---|---|---|---|
+| HumeLink West (NSW, 500kV) | Lattice steel towers; **Other substation steel structures** | Open to EOIs (profile required) | ★★★ substation steel |
+| Sunny Corner Wind Farm (NSW) | 330kV substations and an overhead line | EOIs open **until Dec 2026**; buying from 2028 | ★★★ act now |
+| VicGrid (VIC) | General EOIs: towers, steel supply and fabrication | Open | ★★★ one EOI covers several projects |
+| The Gladstone Project (QLD, Powerlink) | Lattice towers, tubular steel poles | Open date 22 Sep 2026; galvanised stub package closed | ★★ |
+| Star of the South (VIC offshore wind) | Onshore 500kV poles and lattice towers; offshore substation steel | Listed | ★★ |
+| Tarong West Wind Farm (QLD) | Steel fabrication services | Open | ★★ |
+| Cataby Power Station (WA) | Structural steel and pipework fabrication | Open | ★★ |
+| NTx Northern Transmission | Australian steel supply ROI | Favours local mills | ★ (low) |
+| Pottinger, Goyder, Ministers North | Various | Closed or likely closed | n/a |
+
+**Watch-outs:** many packages ask for the share of *locally milled* steel, and the main contractors usually want an Australian presence for site work. Pitch as a supplier of **fabricated, galvanised components to the Tier-1 fabricator or EPC**, not as head contractor. Lead with ISO 9001, ISO 3834, AS/NZS 4680 galvanising and AS/NZS 5131.
+
+### EEPC
+- No overseas trade enquiries were visible publicly. Log in as a member and check the trade enquiry / buyer requirement section, or email the engineering export desk.
+- **Subcontract India 2026: 17-19 Dec, Pune.** Buyers come to find Indian subcontract fabricators, so it is worth going.
+
+### Indian embassies and high commissions
+- Riyadh, Canberra, Wellington and London tender pages list the mission's own works and BHEL/IREL/AIIMS buying. These are not export leads.
+- Use the missions for **introductions**, not tenders: email the commercial wing (Canberra: the ecom.canberra address on the Trade Inquiries page) with the capability statement and ask for a list of buyers and EPCs, plus B2B meetings.
+
+### Actions this week
+1. Create the ICN Gateway capability profile (free).
+2. Submit EOIs: HumeLink West substation steel, Sunny Corner (deadline Dec), VicGrid general steel.
+3. Email the commercial wings in Canberra, Riyadh and Abu Dhabi with the capability statement.
+4. Ask EEPC for trade enquiries in towers, structures and enclosures; decide on Subcontract India attendance.
