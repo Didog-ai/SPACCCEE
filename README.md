@@ -31,6 +31,7 @@ The bot **never sends anything or contacts anyone**. Emails and messages are sav
 | [15-becoming-a-supplier](playbook/15-becoming-a-supplier.md) | How to get approved by big companies: the 10-step process, certifications, the supplier pack, registers and export target companies |
 | [16-where-to-base](playbook/16-where-to-base.md) | Most lucrative countries for electrification steel and where the owner should base (Dubai first, London later) |
 | [17-vendor-targets](playbook/17-vendor-targets.md) | Named companies to get approved with (Gulf contractors, equipment makers, utility registers, UK partners) |
+| [18-enclosure-markets](playbook/18-enclosure-markets.md) | Country-by-country market, sales channels, prices and margins for enclosures, canopies and kiosks |
 
 ## Setup (once)
 
