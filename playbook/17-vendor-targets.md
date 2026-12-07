@@ -100,3 +100,26 @@ More panel builders: ABB, Schneider and Hager publish lists of their UAE partner
 
    They reply slowly, but a letter from them gets meetings.
 5. **Trade data instead of intros:** import data (e.g. Volza, Panjiva) for HS 7308/7326/8538 shows who already imports steel enclosures from India or China. Those buyers already trust imports, so call them directly.
+
+## Technical needs for enclosure work (vs trailers)
+- **Standards:**
+  - IEC 62208 (empty enclosures)
+  - IEC 61439 (LV assemblies; the panel builder certifies these)
+  - IEC 62271-200/-202 (MV switchgear and prefab substations, including internal arc; the OEM type-tests their design)
+  - IEC 60529 IP rating (IP54/55 typical, IP65 outdoor)
+  - IEC 62262 IK impact rating
+- **Sheet and precision:** 1.5–3 mm CRCA, galvanised/Aluzinc, or 316 stainless for coastal sites. Tolerances about ±0.5 mm; tight door gaps. Mostly folded and bolted, not heavy welding.
+- **Machines:**
+  - fibre laser or turret punch
+  - CNC press brake
+  - stud welder
+  - pretreatment plus powder-coat line
+  - foamed-in-place PU gasket machine (or buy gaskets in)
+- **Finish:** RAL 7035 typical, 60–80 µm, salt spray ISO 9227 500–1000 h for the Gulf. Cosmetic finish matters (no scratches; pack for export).
+- **Electrical details:** earth studs and bonding continuity, cutouts and mounting plates to drawing, louvres for 50 °C ambient.
+- **Paperwork:** material certs, dimensional and coating-thickness reports. For own-brand standard enclosures, IP/IK/salt-spray type tests at a lab (CPRI, Intertek, TÜV).
+- **Difficulty order:**
+  1. Generator canopies (easiest)
+  2. Substation kiosk housings
+  3. LV enclosure kits
+  4. MV switchgear panels (hardest, internal arc; later)
