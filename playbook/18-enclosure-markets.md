@@ -84,3 +84,39 @@ South African makers and UK GRP specialists may be **competitors** as well as bu
 - they need simple parts: base frames, roofs, doors, louvres, cable trench covers.
 
 **Qualify on the first call:** "Do you make your housings in-house or buy them? Is your sheet-metal shop your bottleneck?" Job ads for press-brake or powder-coat staff point to in-house work. Best targets are **assemblers without their own metal shop** and makers who are short of capacity. Expect resistance from their factory manager. Pitch overflow and standard sizes, not a full takeover.
+
+## Australia test market (owner is in Australia, Dec 2026)
+Australia is the place to test **B (wall boxes) and A (floor cabinets) through wholesalers** and **C (canopies) with genset packagers**. ECTA 0% duty; we already know the freight and customs.
+
+**Electrical wholesalers (private label or our brand)**
+| Company | Note | Way in |
+|---|---|---|
+| **Middy's** | Largest privately owned independent; 100+ branches | Owner-run, so a faster decision. Head-office product/category manager (Melbourne) |
+| **Lawrence & Hanson** (Sonepar) | 150+ branches | National category manager for enclosures |
+| **Rexel Australia** (Rexel Holdings Australia) | Global group | Category manager; supplier onboarding |
+| **Haymans** | Queensland independent | Good first test in QLD |
+| CNW (NSW), other independents | Regional | Branch managers first |
+
+**Enclosure brands and distributors (they may buy private-label stock)**
+| Company | Note |
+|---|---|
+| **TROPAC** (IP Enclosures) | Distributes steel IP66 wall and floor enclosures |
+| **B&R Enclosures** | Australian-made steel wall boxes; possible overflow buyer, or a competitor |
+| RS Components (RS PRO) | House-brand steel IP66 wall boxes made in China: the price to beat |
+
+**Genset packagers (canopies)**
+| Company | Note |
+|---|---|
+| **Genelite** (Brisbane, Perth) | Canopy fabrication + assembly in-house, 65 dealers. Pitch overflow |
+| **Able Sales** (Melbourne, Brisbane) | Bunded canopies standard; mining |
+| **PowerLink Australia** | 6–3,250 kVA, mining |
+| **Power Systems Australia** (VIC) | Local packaging; check |
+| Campbellfield (VIC) importer/manufacturer | Makes acoustic enclosures and fuel tanks; check |
+
+**Test plan (60 days)**
+1. Buy 3–4 competitor boxes (RS PRO, B&R, Rittal AX) and benchmark price, finish and IP rating.
+2. Ship 1 pallet of wall-box samples (5 sizes) plus 2 floor kits by LCL.
+3. Meet Middy's and Haymans first (independents decide faster), and Genelite with a canopy quote.
+4. Success = one wholesaler stocking order (1 container mixed) + one packager trial order.
+
+**Spec needs:** IP66 test report (IEC/AS 60529), and IK rating. Panels built in them must meet AS/NZS 61439; that is the switchboard builder's job.
