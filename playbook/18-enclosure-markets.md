@@ -51,3 +51,28 @@ All prices are **estimates built from Indian marketplace listings, UK distributo
 Freight is about US$1–2k per 40 ft to Jebel Ali (about 1 week) and US$3–4k to the UK.
 
 **Verdict:** profit per container is about the same as or a bit below trailers (15–35k). The value is **repeat contract volume without dealers or marketing**, and it runs alongside the trailer line. Start with B (fast, cheap samples) and A, and with C for UAE packagers. D once there is a reference.
+
+## Kiosk (D) buyers: who to contact
+Kiosks are **not sold through wholesalers**. The buyers are package-substation and transformer makers who fit their own switchgear and transformer inside, then sell the finished unit to utilities and developers. We supply them the empty steel housing (OEM / contract supply).
+
+| Country | Company | Note |
+|---|---|---|
+| UAE | Emirates Transformer & Switchgear | Package substations |
+| UAE | Middle East Switchgear (Sharjah) | Assembles package substations in Sharjah |
+| UAE | Global Transformers & Switchgears FZCO (JAFZA) | Containerised, cage and skid package substations |
+| UAE | Voltech (Jebel Ali) | Package substation units (check) |
+| Oman | **Voltamp Energy** | Transformers, switchgear, package substations built in Oman |
+| Oman | **Federal Transformers & Switchgears (Zubair Corp.)** | Supplies package substations to KAHRAMAA, Qatar |
+| Saudi Arabia | **WESCOSA** | Package substations up to 1600 kVA |
+| Saudi Arabia | **Advanced Transformer Co. (ATC)** | Package and unit substation transformers |
+| Saudi Arabia | **UTEC**, **Saudi Power Transformer Co.** | Transformer makers |
+| Saudi Arabia | Alfanar | Switchgear and substations (check) |
+| Regional | Elsewedy Electric | Package units, sheet steel/Aluzinc housings |
+| South Africa | **Trafo Power Solutions** | Mini-subs and modular substations across Africa |
+| South Africa | **WEG Transformers Africa (Zest WEG)** | Mini-subs 100–1600 kVA |
+| South Africa | ACTOM | Substations, local content focus |
+| UK | Lucy Electric, Wilson Power Solutions (check) | Unit substations |
+| UK | Glasdon, Acrastyle, Enclosure Shop, Kingsley Plastics, Envico | Substation housings (mostly GRP; steel anti-vandal too) |
+| UK | National Grid (NGED) | Planned tender for GRP and anti-vandal steel substation enclosures (notice Sep 2026) – sell to its suppliers |
+
+South African makers and UK GRP specialists may be **competitors** as well as buyers. Pitch them on overflow and on steel versions they don't make.
