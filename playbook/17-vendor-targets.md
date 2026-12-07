@@ -80,3 +80,23 @@ More panel builders: ABB, Schneider and Hager publish lists of their UAE partner
 2. Build three samples (an LV enclosure, a small canopy, a kiosk shell) and film the factory.
 3. Call or WhatsApp the 20 companies above, then hold a week of Dubai meetings with samples in a showroom or shared space.
 4. Goal: **3 trial orders and 1 repeat customer** by day 90. Then move up to the Tier 1 contractors with these as references.
+
+## Who can introduce us (UAE), ranked by how likely they are to reply
+1. **Commission sales agent** (ex-procurement or ex-sales from a panel builder, genset or switchgear firm in Sharjah/Dubai): 3–5% on *paid* invoices, written contract, disclosed to the customer. Find through LinkedIn ("sales manager switchgear UAE", "procurement genset Sharjah"). Most motivated.
+2. **Suppliers who visit these firms every week:**
+   - Schneider/ABB/Hager distributor account managers (they know every panel builder)
+   - Cummins/Perkins/Stamford engine and alternator dealers (they know every genset packager)
+   - Powder-coat/paint reps (Jotun, National Paints) and steel stockists
+   - Freight forwarders on the India–Jebel Ali lane
+
+   Offer them something back (paint spec, freight volume). They won't introduce a direct competitor of their own product.
+3. **Indian business networks in Dubai/Sharjah:** IBPC Dubai, IBPC Sharjah, BNI chapters, community business groups. Members are often owners of exactly these firms; join and attend.
+4. **Official doors:**
+   - Consulate General of India Dubai (commercial wing)
+   - UAE–India CEPA Council
+   - Dubai Chamber India office
+   - EEPC
+   - Bharat Mart, DP World Jebel Ali (check opening status)
+
+   They reply slowly, but a letter from them gets meetings.
+5. **Trade data instead of intros:** import data (e.g. Volza, Panjiva) for HS 7308/7326/8538 shows who already imports steel enclosures from India or China. Those buyers already trust imports, so call them directly.
