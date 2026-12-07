@@ -30,6 +30,7 @@ The bot **never sends anything or contacts anyone**. Emails and messages are sav
 | [14-master-plan](playbook/14-master-plan.md) | **Start here.** The one-page plan: four phases driven by container gates, the money at each gate, and the decisions needed |
 | [15-becoming-a-supplier](playbook/15-becoming-a-supplier.md) | How to get approved by big companies: the 10-step process, certifications, the supplier pack, registers and export target companies |
 | [16-where-to-base](playbook/16-where-to-base.md) | Most lucrative countries for electrification steel and where the owner should base (Dubai first, London later) |
+| [17-vendor-targets](playbook/17-vendor-targets.md) | Named companies to get approved with (Gulf contractors, equipment makers, utility registers, UK partners) |
 
 ## Setup (once)
 
