@@ -57,3 +57,26 @@ The way in for UK contractors is **Achilles UVDB** registration plus direct cont
 8. Hitachi Energy
 9. Register with DEWA and TAQA (do this alongside the others — free and quick)
 10. Murphy (UK)
+
+## Start smaller: mid-size UAE buyers (owner decision, Dec 2026)
+Skip the giants for now. Get approved with **mid-size UAE firms** first. Their approval is usually ISO 9001 + factory photos/video + a sample + price, and it takes weeks, not months. Orders are 1–2 containers, which fits Phase 1 (4→10 containers/month) without a second engine.
+
+**Products:** simple, repeatable sheet-metal and box-section work, close to what the trailer line already does. Ship **flat-pack** where possible.
+- Generator canopies, base frames and base fuel tanks
+- Package substation housings (11kV kiosks) and LV panel enclosures (kits or painted shells)
+- Cable trays/ladders, skids and frames, solar mounting structures
+
+| Type | Companies (from directories; check each) | Pitch |
+|---|---|---|
+| Generator packagers | Jubaili Bros (Jebel Ali), FG Wilson Engineering FZE (JAFZA), Adpower FZCO (Jebel Ali) | Canopies, base tanks and frames built to their drawings, landed Jebel Ali in about a week |
+| UAE canopy/enclosure shops (overflow subcontract or competitor) | Wamdhah Metal Industries (Sharjah), Accurate Engineering (Sajja), Al-Bahar Metal Cabinets (Dubai Industrial City), Simpsons Switchgear (JAFZA) | Bare fabricated shells; they finish and fit out |
+| Package substation makers | Emirates Transformer & Switchgear, Middle East Switchgear (Sharjah), Global Transformers & Switchgears FZCO (JAFZA), Voltech (Jebel Ali) | Kiosk housings, base frames, transformer tank parts |
+| LV panel builders | Gulf Dynamic Switchgear (Sharjah, Schneider partner), Al Sabir Switchgear (Sharjah), Delta Electric FZE (SAIF Zone), Al Rebou (Sharjah), Safety Electrical Group (Dubai), Link Light Switchgear (Dubai), Binghalib Engineering | Enclosure kits and painted shells, cheaper than local, in standard sizes |
+
+More panel builders: ABB, Schneider and Hager publish lists of their UAE partner panel builders. DEWA publishes approved private 11kV substation contractors.
+
+**90-day plan**
+1. One-page product sheet: enclosure sizes, canopy range, paint/galvanising options, price per kg band, and lead time.
+2. Build three samples (an LV enclosure, a small canopy, a kiosk shell) and film the factory.
+3. Call or WhatsApp the 20 companies above, then hold a week of Dubai meetings with samples in a showroom or shared space.
+4. Goal: **3 trial orders and 1 repeat customer** by day 90. Then move up to the Tier 1 contractors with these as references.
