@@ -1,5 +1,7 @@
 # Setting Up a UK Base in London (and Expanding into the EU)
 
+> **Update Dec 2026:** see [16-where-to-base](16-where-to-base.md). Recommendation is now Dubai first, London around year 3.
+
 Researched November 2026. Not legal or tax advice: every step below needs a UK immigration lawyer and a UK/India tax adviser before acting.
 
 ## The structure
