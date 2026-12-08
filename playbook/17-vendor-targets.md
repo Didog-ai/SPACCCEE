@@ -123,3 +123,26 @@ More panel builders: ABB, Schneider and Hager publish lists of their UAE partner
   2. Substation kiosk housings
   3. LV enclosure kits
   4. MV switchgear panels (hardest, internal arc; later)
+
+## "Big brand" targets: one yes = many containers (Dec 2026)
+Best targets are **brand owners who already import steel products by the container (often from China/Thailand)**. Switching supplier is a smaller step for them than asking a local maker like B&R to move production offshore. Sizing: 10 containers/month is about A$4–8M/yr of purchases, so the target must be a big brand.
+
+**Enclosures, racks, switchboards (same pitch as B&R)**
+- IP Enclosures / TROPAC
+- Erntec
+- Aston Precision (Melb)
+- Prolec (NSW)
+- MFB Products (VIC, racks)
+- SRA Solutions (NSW, data racks)
+- Racktech (Preformed Line Products)
+- SharkRack
+- IPD (distributes ABB/IDE/Elsteel)
+- Europa, Hylec, Ce-Tek (UK)
+
+**Bigger volume, close to our trailer skills (ADR/towing know-how)** *(from background knowledge; check first)*
+- 4x4 and towing: Ironman 4x4, TJM, ARB, Hayman Reese / TAG towbars. Products: bullbars, steel ute trays, canopies, towbars, recovery gear.
+- Gym equipment (steel racks, rigs, benches; China-dominated): Force USA, Lifespan Fitness, Bodyworx
+- Storage and shelving: Dexion, Schaefer, Unistrut Australia (strut and cable support)
+- Farm and livestock: Arrow Farmquip, plus Waratah/BlueScope dealers. Products: gates, panels, crushes.
+
+**How to qualify:** check import records (trade-data sites) for who brings in HS 7326/7308/8708/9506 steel by the container. Ask: "How many containers a month do you import, and from where?"
