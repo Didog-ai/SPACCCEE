@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>QLD trailer roadshow route</title>
+<meta name="claude:search" content="A road-trip route map of Queensland trailer makers and dealers, starting from Chandler in Brisbane. Numbered stops are plotted on a schematic map and coloured by day, with a run sheet listing each stop's address, phone and pitch. Like a sales territory plan or delivery route sheet.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,800&family=Archivo:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e0e0e);--ink:light-dark(#111,#eee);--mute:light-dark(#666,#aaa);--line:light-dark(#ddd,#333);--red:#e4002b;--land:light-dark(#f4f4f2,#1a1a1a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+main{max-width:1240px;margin:0 auto;padding:24px 16px 60px}
+header{border-top:8px solid var(--ink);padding-top:16px}
+h1{font:800 clamp(32px,5vw,52px)/1.05 Archivo;font-stretch:112%;margin:0 0 8px}
+h2{font:800 26px/1.1 Archivo;font-stretch:112%;margin:36px 0 10px}
+p{max-width:70ch;margin:6px 0}
+.mute{color:var(--mute);font-size:14px}
+.maps{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:16px;margin-top:18px}
+@media(max-width:800px){.maps{grid-template-columns:minmax(0,1fr)}}
+figure{margin:0;border-top:3px solid var(--ink);padding-top:8px}
+figcaption{font-weight:600;font-size:14px;margin-bottom:6px}
+svg{width:100%;display:block;background:var(--land)}
+.days{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.days button{font:600 14px Archivo;min-height:44px;padding:0 14px;border:2px solid var(--c);background:var(--bg);color:var(--ink);cursor:pointer}
+.days button[aria-pressed=true]{background:var(--c);color:#fff}
+button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.day{display:grid;grid-template-columns:110px minmax(0,1fr);gap:16px;border-top:2px solid var(--ink);padding:14px 0}
+@media(max-width:600px){.day{grid-template-columns:minmax(0,1fr)}}
+.dn{font:800 56px/1 Archivo;font-stretch:112%;color:var(--c)}
+.dmeta{font-size:14px;color:var(--mute)}
+ol{list-style:none;margin:0;padding:0}
+li{display:grid;grid-template-columns:34px minmax(0,1fr);gap:10px;padding:8px 0;border-bottom:1px solid var(--line)}
+.num{width:30px;height:30px;border-radius:50%;background:var(--c);color:#fff;font:700 13px/30px Archivo;text-align:center}
+.nm{font-weight:600}.tag{font-size:12px;border:1px solid var(--line);padding:0 6px;margin-left:6px;white-space:nowrap}
+.pitch{font-size:14px}.addr{font-size:14px;color:var(--mute)}
+.key{display:flex;flex-wrap:wrap;gap:14px;font-size:14px;margin-top:8px}
+.key span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:50%;background:var(--k);margin-right:6px;vertical-align:-1px}
+.tips{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.tips div{border-top:3px solid var(--red);padding-top:8px}
+</style></head><body><main>
+<header><h1>Queensland roadshow: 52 stops in 9 days, starting from Chandler</h1>
+<p>Do <b>days 1–5 in South-East Queensland first</b>: 37 stops within about 2 hours of home, and every big maker in the BITRE data that has a QLD site. Days 6–9 are a separate northbound run up the Bruce Highway once the trailer and pitch are proven.</p>
+<p class="mute">Map positions are approximate (suburb level). Kilometres are straight-line distance × 1.25, so they're only a rough guide. Confirm addresses marked "confirm" by phone before you go.</p></header>
+<div class="days" id="days"></div>
+<div class="maps">
+<figure><figcaption id="cap">South-East Queensland: days 1–5</figcaption><svg id="seq" viewBox="0 0 800 640" role="img" aria-label="Map of south-east Queensland stops"></svg></figure>
+<figure><figcaption>All of Queensland</figcaption><svg id="qld" viewBox="0 0 360 640" role="img" aria-label="Map of all Queensland stops"></svg>
+<div class="key"><span style="--k:#111">Big maker / brand</span><span style="--k:#e4002b">Dealer (in its day colour)</span></div></figure>
+</div>
+<h2>Run sheet</h2>
+<div id="sheet"></div>
+<h2>How to work each stop</h2>
+<div class="tips">
+<div><b>Lead with the trailer on the hitch.</b> Park so it's the first thing they see. Ask for the owner or buyer by name if you have it, otherwise "who decides what stock you carry?"</div>
+<div><b>Ask for one thing: a sample container.</b> A mixed container of their 5–10 best sellers, on pay-when-sold terms. Leave the range PDF from research/qld/out/catalogues.</div>
+<div><b>Makers get a different pitch.</b> Stonegate, Century, Telwater, Trailers 2000 and the camper brands: offer private label, chassis and kits, or overflow capacity. Don't say "switch".</div>
+<div><b>Log every visit the same day</b> in the sales bot: who you met, what they stock, VINs off their yard for the RAV check, and the follow-up date.</div>
+</div>
+<p class="mute" style="margin-top:24px">Skipped on purpose: Just Trailers and Trailerworld (they market against imports). Heavy-trailer makers without a confirmed QLD address are left out.</p>
+</main>
+<script>
+{
+const S=[{"d": 1, "n": "John Crawford Marine", "t": "Boat dealer (sells Stessco, Seatrail boat trailers)", "a": "1031 Manly Road, Tingalpa", "p": "", "k": "boat", "y": -27.478, "x": 153.125}, {"d": 1, "n": "Kwik-Load Trailers", "t": "Dealer", "a": "7 Albion Street, Woolloongabba", "p": "(07) 3391 2008", "k": "box", "y": -27.49, "x": 153.04}, {"d": 1, "n": "Century Trailers", "t": "Big maker, ~424/month (BITRE). Squeeze target #2", "a": "Rocklea (confirm street: call)", "p": "(07) 3195 0404", "k": "maker", "y": -27.545, "x": 153.0}, {"d": 1, "n": "Austrack Campers (showroom)", "t": "Camper maker, ~258/month. Chassis pitch", "a": "7 Collinsvale Street, Rocklea", "p": "(07) 3112 7868", "k": "camper", "y": -27.55, "x": 153.01}, {"d": 1, "n": "Brisbane Trailers", "t": "Dealer", "a": "131 Boniface Street, Archerfield", "p": "(07) 3277 9522", "k": "box", "y": -27.56, "x": 153.004}, {"d": 1, "n": "Stonegate Industries HQ", "t": "No.1 brand, ~1,185/month. Direct buyer / private label", "a": "947 Beaudesert Road, Archerfield", "p": "(07) 3800 1283", "k": "maker", "y": -27.567, "x": 153.013}, {"d": 1, "n": "Market Direct Campers", "t": "Camper maker, ~197/month. Chassis pitch", "a": "973 Beaudesert Road, Archerfield", "p": "", "k": "camper", "y": -27.57, "x": 153.012}, {"d": 1, "n": "Century Caravans", "t": "Caravans (Century group)", "a": "730 Boundary Road, Coopers Plains", "p": "", "k": "camper", "y": -27.565, "x": 153.035}, {"d": 1, "n": "Taipan Trailers", "t": "Dealer", "a": "86 Johnson Road, Hillcrest", "p": "(07) 3809 4466", "k": "box", "y": -27.668, "x": 153.025}, {"d": 1, "n": "G & S Trailers", "t": "Dealer", "a": "3/100 Kingston Road, Underwood", "p": "(07) 3299 5585", "k": "box", "y": -27.608, "x": 153.11}, {"d": 1, "n": "Topline Trailers", "t": "Australian builder: capacity / chassis angle", "a": "1 Pintu Drive, Tanah Merah", "p": "0499 116 339", "k": "box", "y": -27.665, "x": 153.17}, {"d": 1, "n": "Trailers Down Under", "t": "Tier 1 dealer, price-beat range, ~1.5 containers/month", "a": "14-22 Henry Street, Loganholme", "p": "(07) 3806 2906", "k": "box", "y": -27.684, "x": 153.192}, {"d": 2, "n": "Tuff Trailers", "t": "Heavy (low loaders): sub-assembly pitch", "a": "Crestmead (confirm street)", "p": "", "k": "heavy", "y": -27.69, "x": 153.08}, {"d": 2, "n": "GFAB Trailers (AU base)", "t": "Boat/jet-ski trailer maker (NZ-made, imports to QLD)", "a": "Ormeau (confirm street)", "p": "", "k": "boat", "y": -27.768, "x": 153.255}, {"d": 2, "n": "Telwater / Move Boat Trailers", "t": "No.3 trailer maker, ~429/month boat trailers", "a": "53 Waterway Drive, Coomera", "p": "", "k": "boat", "y": -27.858, "x": 153.33}, {"d": 2, "n": "Stonegate Gold Coast", "t": "Stonegate store: talk to the manager", "a": "Molendinar", "p": "", "k": "maker", "y": -27.972, "x": 153.36}, {"d": 2, "n": "Trailers Direct", "t": "Dealer, ~1 container/month", "a": "62 Harper Street, Molendinar", "p": "(07) 5531 0874", "k": "box", "y": -27.978, "x": 153.368}, {"d": 2, "n": "Australia Pacific Trailers", "t": "Australian builder: capacity angle", "a": "24 Brisbane Road, Labrador", "p": "(07) 3137 9516", "k": "box", "y": -27.945, "x": 153.4}, {"d": 3, "n": "Mars Campers", "t": "Camper maker, ~41/month", "a": "Richlands showroom (confirm street)", "p": "", "k": "camper", "y": -27.595, "x": 152.955}, {"d": 3, "n": "FMS Trailers", "t": "Custom galvanised builder", "a": "39 Huxham Street, Raceview", "p": "(07) 3279 7881", "k": "box", "y": -27.64, "x": 152.775}, {"d": 3, "n": "Hans Trailers (Hans Group)", "t": "Builder, ~1 container/month", "a": "330 Warwick Road, Yamanto", "p": "1300 511 447", "k": "box", "y": -27.66, "x": 152.74}, {"d": 3, "n": "Stonegate Toowoomba", "t": "Stonegate store", "a": "Harristown, Toowoomba", "p": "", "k": "maker", "y": -27.58, "x": 151.93}, {"d": 3, "n": "Toowoomba Trailers", "t": "Tier 1 dealer", "a": "2 Molloy Street, Toowoomba", "p": "0402 519 137", "k": "box", "y": -27.555, "x": 151.955}, {"d": 3, "n": "Nathan Trailers", "t": "Stockists statewide: wholesaler lead", "a": "12 Wylie Street, Toowoomba", "p": "(07) 4639 4400", "k": "box", "y": -27.548, "x": 151.942}, {"d": 3, "n": "Rhino Trailers", "t": "Dealer", "a": "57-75 Industrial Avenue, Wilsonton", "p": "1300 474 466", "k": "box", "y": -27.543, "x": 151.918}, {"d": 3, "n": "Trailer Warehouse", "t": "Dealer", "a": "410 Cambooya Wyreema Road, Cambooya", "p": "(07) 4696 1406", "k": "box", "y": -27.71, "x": 151.865}, {"d": 3, "n": "Lite Haul Trailers", "t": "Dealer/builder", "a": "140 Tyson Road, Felton South", "p": "(07) 4693 7161", "k": "box", "y": -27.81, "x": 151.76}, {"d": 4, "n": "Dalby Trailers", "t": "Tier 1 dealer", "a": "15 Hospital Road, Dalby", "p": "0483 909 007", "k": "box", "y": -27.18, "x": 151.265}, {"d": 4, "n": "Stonegate Brendale", "t": "Stonegate store", "a": "Brendale", "p": "", "k": "maker", "y": -27.32, "x": 152.985}, {"d": 4, "n": "Austrailers Mfg (Qld)", "t": "Australian builder: capacity angle", "a": "17 Huntington Street, Clontarf", "p": "(07) 3284 8911", "k": "box", "y": -27.255, "x": 153.08}, {"d": 4, "n": "Austrack Campers HQ", "t": "Camper maker HQ", "a": "73 Lear Jet Drive, Caboolture", "p": "(07) 5498 3888", "k": "camper", "y": -27.083, "x": 152.952}, {"d": 4, "n": "Market Direct Caboolture", "t": "Camper maker showroom", "a": "49 Lear Jet Drive, Caboolture", "p": "", "k": "camper", "y": -27.086, "x": 152.955}, {"d": 5, "n": "Trailers 2000 (factory)", "t": "Australian Made, supplies Bunnings: private label / capacity", "a": "10 Biondi Crescent, Beerwah", "p": "(07) 5494 6711", "k": "maker", "y": -26.858, "x": 152.96}, {"d": 5, "n": "Sunshine Coast Trailers", "t": "Builder", "a": "102a Pignata Road, Palmview", "p": "(07) 5494 5555", "k": "box", "y": -26.745, "x": 153.065}, {"d": 5, "n": "Bonanza Trailers", "t": "Tier 1: 4 branches QLD/NSW/WA, ~2 containers/month", "a": "7071 Bruce Highway, Chevallum", "p": "1300 422 922", "k": "box", "y": -26.705, "x": 152.99}, {"d": 5, "n": "Sunny Trailers", "t": "Dealer", "a": "1/82 Enterprise Street, Kunda Park", "p": "0416 644 497", "k": "box", "y": -26.665, "x": 153.035}, {"d": 5, "n": "Trailers Direct (Sunshine Coast)", "t": "Branch of Trailers Direct", "a": "191 Brisbane Road (confirm suburb)", "p": "", "k": "box", "y": -26.69, "x": 153.11}, {"d": 6, "n": "Trailers Now", "t": "Dealer", "a": "11 Industrial Avenue, Dundowran (Hervey Bay)", "p": "(07) 4194 5678", "k": "box", "y": -25.29, "x": 152.77}, {"d": 6, "n": "Bargara Trailers", "t": "Dealer", "a": "16 Francis Place, Innes Park", "p": "0412 990 979", "k": "box", "y": -24.87, "x": 152.48}, {"d": 6, "n": "The Trailer Shop (Yeomans)", "t": "Dealer", "a": "4 Lester Street, Norville (Bundaberg)", "p": "(07) 4152 0224", "k": "box", "y": -24.885, "x": 152.335}, {"d": 6, "n": "Wide Bay Trailers", "t": "Tier 1: imports and assembles, ~1 container/month", "a": "68 Mulgrave Street, Gin Gin", "p": "1300 237 887", "k": "box", "y": -24.99, "x": 151.955}, {"d": 7, "n": "Australia Pacific Trailers (Rocky)", "t": "Builder branch", "a": "17 Gladstone Road, Allenstown", "p": "(07) 3137 9516", "k": "box", "y": -23.39, "x": 150.505}, {"d": 7, "n": "Cambuilt Trailers & Parts", "t": "Dealer", "a": "1/197 Kent Street, Rockhampton City", "p": "(07) 4922 3760", "k": "box", "y": -23.375, "x": 150.51}, {"d": 7, "n": "Mackay Trailers", "t": "Dealer", "a": "41 Malcomson Street, North Mackay", "p": "(07) 4940 0722", "k": "box", "y": -21.13, "x": 149.18}, {"d": 8, "n": "Market Direct Townsville", "t": "Camper showroom", "a": "1/14 Keane Street, Currajong", "p": "", "k": "camper", "y": -19.28, "x": 146.78}, {"d": 8, "n": "Austrack Townsville", "t": "Camper showroom", "a": "Mundingburra", "p": "", "k": "camper", "y": -19.295, "x": 146.787}, {"d": 8, "n": "Titanium Trailers & Accessories", "t": "Dealer, ~120/month brand (BITRE)", "a": "6/66 Pilkington Street, Garbutt", "p": "(07) 4410 9797", "k": "box", "y": -19.263, "x": 146.775}, {"d": 8, "n": "Budget Trailers", "t": "Dealer", "a": "16 Hamill Street, Garbutt", "p": "(07) 4775 1255", "k": "box", "y": -19.266, "x": 146.772}, {"d": 8, "n": "Swiftco Trailers", "t": "Bunnings supplier: private label", "a": "16 Langton Street, Garbutt", "p": "(07) 4755 0092", "k": "maker", "y": -19.268, "x": 146.778}, {"d": 9, "n": "FNQ Trailers & Accessories", "t": "Dealer", "a": "97 Bruce Highway, Edmonton", "p": "0418 100 557", "k": "box", "y": -17.02, "x": 145.745}, {"d": 9, "n": "Cairns Trailers", "t": "Dealer", "a": "56 Nelson Street, Bungalow", "p": "(07) 4035 5556", "k": "box", "y": -16.94, "x": 145.76}, {"d": 9, "n": "Taylors Trailers", "t": "Dealer", "a": "184 English Street, Manunda", "p": "(07) 4032 1717", "k": "box", "y": -16.935, "x": 145.75}];
+const HOME={n:"Home: Chandler",y:-27.514,x:153.149};
+const DAYS={1:["Brisbane south & bayside","#e4002b"],2:["Logan & Gold Coast","#0067b1"],3:["Ipswich & Toowoomba (stay overnight)","#7a3db8"],4:["Dalby, then Brisbane north & Caboolture","#d4720b"],5:["Sunshine Coast","#00857c"],6:["Hervey Bay, Bundaberg, Gin Gin","#8a5a2b"],7:["Rockhampton & Mackay","#c2185b"],8:["Townsville","#3949ab"],9:["Cairns","#2e7d32"]};
+const km=(a,b)=>{const r=Math.PI/180,d=Math.sin((b.y-a.y)*r/2)**2+Math.cos(a.y*r)*Math.cos(b.y*r)*Math.sin((b.x-a.x)*r/2)**2;return 6371*2*Math.asin(Math.sqrt(d))*1.25};
+const by={};S.forEach(s=>(by[s.d]=by[s.d]||[]).push(s));
+const legs=d=>{let p=by[d],path=[];const start=d==4?by[3].at(-1):d>=7?by[d-1].at(-1):HOME;path=[start,...p];if(d<=2||d==4||d==5)path.push(HOME);return path};
+const dist=d=>{const p=legs(d);let t=0;for(let i=1;i<p.length;i++)t+=km(p[i-1],p[i]);return Math.round(t/10)*10};
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const coastSEQ=[[-26.39,153.09],[-26.68,153.13],[-26.80,153.14],[-27.06,153.16],[-27.23,153.11],[-27.33,153.07],[-27.40,153.16],[-27.52,153.29],[-27.70,153.36],[-27.86,153.42],[-27.97,153.43],[-28.17,153.54]];
+const coastQ=[[-28.17,153.54],[-27.4,153.15],[-26.8,153.13],[-26.39,153.09],[-25.9,153.09],[-25.29,152.85],[-24.87,152.35],[-23.85,151.27],[-23.4,150.9],[-22.5,150.6],[-21.14,149.2],[-20.0,148.25],[-19.25,146.82],[-18.25,146.0],[-16.92,145.78],[-16.0,145.4]];
+let sel=0;
+function draw(svg,box,W,H,days,small){
+  const [y0,y1,x0,x1]=box,P=s=>[((s.x-x0)/(x1-x0))*W,((y1-s.y)/(y1-y0))*H];
+  const line=a=>a.map(([y,x])=>P({y,x}).map(v=>v.toFixed(1)).join(',')).join(' ');
+  let h=`<polyline points="${line(small?coastQ:coastSEQ)}" fill="none" stroke="#7fb2d9" stroke-width="3" stroke-dasharray="6 4"/><text x="${W-8}" y="${H-10}" text-anchor="end" font-size="${small?10:13}" fill="#4a8fc4">coast (approx.)</text>`;
+  days.forEach(d=>{const c=DAYS[d][1],dim=sel&&sel!=d;const p=legs(d).map(s=>P(s).join(',')).join(' ');h+=`<polyline points="${p}" fill="none" stroke="${c}" stroke-width="${small?2:3}" opacity="${dim?.15:.9}" stroke-linejoin="round"/>`});
+  const hp=P(HOME);h+=`<rect x="${hp[0]-8}" y="${hp[1]-8}" width="16" height="16" fill="#111" stroke="#fff" stroke-width="2"/>`;
+  if(!small)h+=`<text x="${hp[0]+12}" y="${hp[1]+5}" font-weight="700" font-size="14" fill="currentColor">Chandler (start)</text>`;
+  days.forEach(d=>{const c=DAYS[d][1],dim=sel&&sel!=d;by[d].forEach(s=>{const[x,y]=P(s),i=S.indexOf(s)+1,r=small?4:11;
+    h+=`<g opacity="${dim?.2:1}"><circle cx="${x}" cy="${y}" r="${r}" fill="${s.k=='box'?c:'#111'}" stroke="${s.k=='box'?'#fff':c}" stroke-width="${small?1.5:3}"><title>${i}. ${esc(s.n)}</title></circle>${small?'':`<text x="${x}" y="${y+4}" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">${i}</text>`}</g>`})});
+  const towns=small?[["Brisbane",-27.47,153.02],["Bundaberg",-24.87,152.35],["Rockhampton",-23.38,150.5],["Mackay",-21.14,149.18],["Townsville",-19.26,146.8],["Cairns",-16.92,145.77],["Toowoomba",-27.56,151.95]]:[["Brisbane CBD",-27.47,153.025],["Ipswich",-27.615,152.76],["Toowoomba",-27.5,151.95],["Dalby",-27.13,151.265],["Caboolture",-27.04,152.95],["Gold Coast",-28.03,153.36],["Sunshine Coast",-26.6,153.0]];
+  towns.forEach(([n,y,x])=>{const[a,b]=P({y,x});h+=`<text x="${a}" y="${b-14}" text-anchor="middle" font-size="${small?10:12}" fill="#777">${n}</text>`});
+  svg.innerHTML=h;
+}
+function render(){
+  const seqDays=sel>=6?[sel]:[1,2,3,4,5].filter(d=>!sel||d==sel||true);
+  const seq=document.getElementById('seq');
+  if(sel){const p=legs(sel);const ys=p.map(s=>s.y),xs=p.map(s=>s.x);const pad=sel>=6||sel==3||sel==4?.2:.05;draw(seq,[Math.min(...ys)-pad,Math.max(...ys)+pad,Math.min(...xs)-pad*1.5,Math.max(...xs)+pad*1.5],800,640,[sel],false);document.getElementById('cap').textContent=`Day ${sel}: ${DAYS[sel][0]}`}
+  else{draw(seq,[-28.1,-26.55,151.1,153.6],800,640,[1,2,3,4,5],false);document.getElementById('cap').textContent=sel?`Day ${sel}: ${DAYS[sel][0]}`:'South-East Queensland: days 1–5'}
+  draw(document.getElementById('qld'),[-28.4,-16.6,144.9,154.2],360,640,[1,2,3,4,5,6,7,8,9],true);
+  document.querySelectorAll('#days button').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.d==sel)));
+}
+document.getElementById('days').innerHTML=`<button data-d="0" style="--c:#111">All days</button>`+Object.keys(DAYS).map(d=>`<button data-d="${d}" style="--c:${DAYS[d][1]}">Day ${d}</button>`).join('');
+document.getElementById('days').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;sel=+b.dataset.d;render()});
+const lbl={box:'dealer',maker:'big maker',boat:'boat',camper:'caravan/camper',heavy:'heavy'};
+document.getElementById('sheet').innerHTML=Object.keys(DAYS).map(d=>{const c=DAYS[d][1];return `<section class="day" style="--c:${c}"><div><div class="dn">${d}</div><div class="nm">${DAYS[d][0]}</div><div class="dmeta">${by[d].length} stops · ~${dist(+d)} km</div></div><ol>${by[d].map(s=>`<li><span class="num">${S.indexOf(s)+1}</span><div><span class="nm">${esc(s.n)}</span><span class="tag">${lbl[s.k]}</span><div class="pitch">${esc(s.t)}</div><div class="addr">${esc(s.a)}${s.p?' · '+esc(s.p):''}</div></div></li>`).join('')}</ol></section>`}).join('');
+render();
+}
+</script></body></html>
