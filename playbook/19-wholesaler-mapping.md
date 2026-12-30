@@ -24,3 +24,50 @@ There is **no public government list of who imported which trailers**. The map h
 ## Caution
 - Retailers may have supply agreements with the wholesaler. Pitch **"add our range"** before "switch".
 - Don't disparage the wholesaler. Compete on terms, delivery and build quality.
+
+---
+
+## Results — BITRE data, 12 months to Nov 2026
+Source: BITRE "Road vehicle entry and recall statistics" XLSX, Nov 2026 issue, tables 39–42 (owner downloaded the files). Full ranking: `data/trailer-makes-12m-to-nov2026.csv`.
+
+**Market size:** about 128,000 very-light and light trailers (not caravans) entered on the RAV in 12 months, about 10,600 a month. About 23% come from small makers, which BITRE groups as "Other makes".
+
+### Top trailer brands (very light + light + medium, last 12 months)
+| # | Make | 12 months | Per month | Nov 26 vs Nov 25 | What they are (from web checks) | Play |
+|---|---|---|---|---|---|---|
+| 1 | Stonegate Industries | 14,220 | ~1,185 | 1,210 vs 1,147 | QLD; sells through its own 5 warehouses (Brisbane ×2, Toowoomba, Gold Coast, Melbourne) | **Direct buyer**, not a bypass target: it is its own retailer |
+| 2 | Victorian Trailers | 10,161 | ~847 | 733 vs 964 ↓ | Melbourne maker; wholesales to **agents in every state**; says 80% made in Australia | **Classic squeeze target**: map its agents |
+| 3 | Telwater | 5,145 | ~429 | ↑ | Boat builder (boat trailers) | Skip (boat channel) |
+| 4 | Century Trailers | 5,087 | ~424 | 392 vs 452 ↓ | Says it sold 8,000+ trailers last year; one forum comment says China-made, assembled in Australia (unverified) | **Squeeze target**: map dealers |
+| 5 | Bigman Trailer | 3,366 | ~280 | 292 vs 4 ↑↑ | VIC; 5 own stores plus dealers in NSW/TAS/WA; fast growth | Direct buyer and supplier pitch |
+| 6 | John Papas Trailers | 2,783 | ~232 | 28 vs 231 ↓↓ | Sydney | Volume collapsing: a supplier problem? **Approach now** |
+| 7 | T & J Trailers | 2,698 | ~225 | 78 vs 0 | Unknown; 1,538 this year, new entrant | Identify via VIN |
+| 8 | Superior Trailers | 2,642 | ~220 | ↑ | Brisbane | Identify dealers |
+| 9 | MW Manufacturing | 2,590 | ~216 | ↑ | Likely boat trailers | Check |
+| 10 | King Kong Trailers | 2,510 | ~209 | 186 vs 92 ↑ | Sold via Digger King (Murwillumbah NSW) and others | Map dealers |
+| 11 | Dunbier | 2,463 | ~205 | — | Boat trailers | Skip |
+| 12 | Cruiser Trailer And Chassis | 2,370 | ~198 | ↑ | Unknown | Identify via VIN |
+| 13 | Coastmac | 2,326 | ~194 | ↓ | QLD boat trailers | Skip |
+| 15 | Basic Trailers | 1,810 | ~151 | — | Unknown | Identify |
+| 16 | **Zhenjiang – SWT Metal Products** | 1,616 | ~135 | 164 vs 104 ↑ | **Chinese factory** (5,000+ trailers a year, exports to Oceania). An Australian importer resells them | **Displace China**: find the importer from VINs on retailer stock |
+| 17 | Modern Trailers | 1,457 | ~121 | — | Unknown | Identify |
+| 18 | Titanium | 1,436 | ~120 | ↑ | QLD | Map |
+| 19 | NBT Trailers | 1,431 | ~119 | ↑ | Unknown | Identify |
+| — | Oriental Shimao Group | 222 | ~19 | ↑ | Chinese factory | Displace China |
+
+(Vawdrey, Maxitrans and Bruce Rock are semi-trailers, so they are excluded.)
+
+### What the data says
+1. **Two kinds of "big player":**
+   - **Vertically integrated** (Stonegate, Big Man) own their yards, so there are no retailers to squeeze. Pitch them as **direct buyers**. Stonegate alone is ~1,200 trailers a month.
+   - **Wholesale-to-agent** (Victorian Trailers, Century, probably King Kong and Superior) fit the owner's squeeze strategy exactly.
+2. **Chinese factories register under their own name** (Zhenjiang SWT, Oriental Shimao). Their Australian importers are the easiest to displace on delivery reliability and service.
+3. **Declining brands are buying signals:** John Papas (−88% Nov vs Nov), Victorian Trailers (−24%), Century (−13%). A falling RAV count often means a supply problem.
+4. **Big-box retail:** Bunnings sells Trailers 2000 and Swiftco; Mitre 10 sells Willsandco. One national retailer can replace ten small ones.
+5. BITRE gives **no state split and no retailer names**. Retailer mapping still needs dealer lists and VIN lookups.
+
+### Next actions
+1. **This week:** list Victorian Trailers' and Century's agents/dealers (websites, Google Maps, Onlytrailers dealer pages). Visit or call 10 of them with the retailer offer.
+2. **VIN sweep:** collect 30 VINs from Onlytrailers/Gumtree listings and check each on the RAV search. Note WMI (`L` = China) and approval holder for Zhenjiang SWT, T&J, Cruiser, Basic, Modern and NBT.
+3. **Direct pitch:** Stonegate, Big Man and John Papas. Offer a container trial on our standard terms.
+4. **Monthly:** download each new BITRE XLSX and track whether target brands fall as our retailer wins rise.
