@@ -80,7 +80,7 @@ All trailer types on the RAV, 12 months to Nov 2026: about **188,000 a year (~15
 | Segment | Units / 12 months | Named makes | Biggest makes |
 |---|---|---|---|
 | Very light + light (box, tradie, tipper, car, plant) | ~127,800 | 147 | Stonegate, Victorian Trailers, Century, Big Man, John Papas |
-| Boat trailers | ~16,000 (named makes) | 7+ | Telwater 429/mo, MW Manufacturing 216 (check), Dunbier 205, Coastmac 194, Easytow 88, Ausmarine 57, Precision 29 |
+| Boat trailers | ~14,600 (named makes) | 7 | Telwater 429/mo, MW Manufacturing 216 (check), Dunbier 205, Coastmac 194, Easytow 88, Ausmarine 57, Precision 29 |
 | Medium (2–4.5 t ATM: plant, flat-top, tiny-home, horse floats) | ~5,500 | 100 | Century, BTH, Sureweld, Ox, FWR, Wrangler, Cruiser, UTF |
 | Caravans + campers | ~40,900 | 53 | Jayco 449/mo, Regent 258, Austrack 258, Ezytrail 198, Market Direct 197, Crusader 103, Stoney Creek 88 |
 | Heavy (semi, dog, tipper, low-loader) | ~14,600 | 49 | Vawdrey 151/mo, Maxitrans 100, Bruce Rock 48, Jamieson 37, Howard Porter 36, AAA 35, CIMC 34 |
