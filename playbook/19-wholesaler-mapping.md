@@ -71,3 +71,35 @@ Source: BITRE "Road vehicle entry and recall statistics" XLSX, Nov 2026 issue, t
 2. **VIN sweep:** collect 30 VINs from Onlytrailers/Gumtree listings and check each on the RAV search. Note WMI (`L` = China) and approval holder for Zhenjiang SWT, T&J, Cruiser, Basic, Modern and NBT.
 3. **Direct pitch:** Stonegate, Big Man and John Papas. Offer a container trial on our standard terms.
 4. **Monthly:** download each new BITRE XLSX and track whether target brands fall as our retailer wins rise.
+
+---
+
+## Every segment — "we can make them all" (added 30 Dec 2026)
+All trailer types on the RAV, 12 months to Nov 2026: about **188,000 a year (~15,700 a month)**. 267 named makes are listed in `data/all-trailer-makes-12m-to-nov2026.csv`, each with a type tag.
+
+| Segment | Units / 12 months | Named makes | Biggest makes |
+|---|---|---|---|
+| Very light + light (box, tradie, tipper, car, plant) | ~127,800 | 147 | Stonegate, Victorian Trailers, Century, Big Man, John Papas |
+| Boat trailers | ~16,000 (named makes) | 7+ | Telwater 429/mo, MW Manufacturing 216 (check), Dunbier 205, Coastmac 194, Easytow 88, Ausmarine 57, Precision 29 |
+| Medium (2–4.5 t ATM: plant, flat-top, tiny-home, horse floats) | ~5,500 | 100 | Century, BTH, Sureweld, Ox, FWR, Wrangler, Cruiser, UTF |
+| Caravans + campers | ~40,900 | 53 | Jayco 449/mo, Regent 258, Austrack 258, Ezytrail 198, Market Direct 197, Crusader 103, Stoney Creek 88 |
+| Heavy (semi, dog, tipper, low-loader) | ~14,600 | 49 | Vawdrey 151/mo, Maxitrans 100, Bruce Rock 48, Jamieson 37, Howard Porter 36, AAA 35, CIMC 34 |
+| Horse floats | ~860 (named) | 5 | Regency (1 → 70 in Nov), Peaceland, Imperial |
+| Chinese factories under own name | ~1,900 | 4 | Zhenjiang SWT, Oriental Shimao, Zhengqi, Jinan Aoxiang |
+
+### What we offer each segment
+| Segment | What we ship | Who to pitch | Note |
+|---|---|---|---|
+| **Boat trailers** | Galvanised flat-pack boat trailers, or **frames/kits** for boat builders | **Telwater** (Quintrex/Stacer boats: own trailers, ~430/mo), Dunbier, Coastmac, Easytow, Ausmarine. Boat dealers are the retailers to bypass | Hot-dip galv is essential (salt water). Boat builders buy as OEM, so it's a contract-supply sale, not retail |
+| **Caravans/campers** | **Chassis + drawbars** (our existing caravan-chassis plan), camper bodies-in-white | Jayco, Regent, Crusader, Supreme, Leader, New Age: local builders who buy chassis | Austrack, Ezytrail and Market Direct are widely reported as China-built. Confirm with VINs (`L` prefix) and pitch them as a non-China second source |
+| **Heavy / semi** | Not whole trailers. Fabricated **sub-assemblies**: tipper bodies, chassis rails, landing-leg brackets, mudguard sets, toolboxes, headboards | Vawdrey, Maxitrans, Bruce Rock, Howard Porter, AAA, FWR, Krueger | Big, steady OEM volume; needs ISO 9001 and weld procedures (see 15-becoming-a-supplier). CIMC is Chinese, so its buyers are China-displacement targets |
+| **Medium / plant** | Plant trailers, flat-tops, tiny-home chassis | Hire companies (via dealers), Sureweld, Ox, FWR, UTF; Oz Tiny Homes / Expanda chassis | Higher value per unit, fewer per container |
+| **Horse floats** | Float chassis + frames | Regency (fast growth), Peaceland, Imperial | Small market but high value |
+| **Box/utility** | Full flat-pack trailers | See the table above | Core business |
+
+### Priority order (volume × ease)
+1. **Box/utility squeeze:** Victorian Trailers and Century agents; direct pitch to Stonegate, Big Man, John Papas.
+2. **Boat:** Telwater, Dunbier, Coastmac. About 800 units a month between them, and galvanised flat-pack suits our model.
+3. **Caravan chassis:** Jayco, Regent, Crusader, plus China-built camper brands looking for a second source.
+4. **Heavy sub-assemblies:** Vawdrey and Maxitrans once ISO 9001 is in place.
+5. Medium, plant and horse floats as add-ons in mixed containers.
